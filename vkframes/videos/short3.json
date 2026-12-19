@@ -1,0 +1,27 @@
+{
+  "id": "short3-ps2-army-rumour",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"say": "In 2000, a rumour said your PS2 was being used for military computers.",
+     "card": "The PS2 army?", "headline": "A console army?", "zoom": "in"},
+    {"say": "Nobody proved it. But why did people believe it?",
+     "image": "PS2-Fat-Console-Set.jpg", "headline": "Why believe it?", "zoom": "out"},
+    {"say": "The story said Iraq was buying thousands of PS2s to link together for military use.",
+     "card": "Thousands of PS2s, linked together?", "headline": "The story", "zoom": "in"},
+    {"say": "People believed it because Japan had already put the PS2 under export control.",
+     "card": "Export controlled. Japan, 2000.", "headline": "The real part", "zoom": "in"},
+    {"say": "Its main chip, the Emotion Engine, was so good at 3D maths that it was treated almost like military hardware.",
+     "image": "PS2-Emotion-Engine.jpg", "headline": "This chip", "zoom": "in"},
+    {"say": "The army story was never proven. But it shows how powerful this console really was.",
+     "image": "PS2-Fat-Console-Set.jpg", "headline": "Just a rumour", "stamp": "Unproven", "zoom": "out"},
+    {"say": "That's one of seven secrets your PS2 kept. The full list is on the channel.",
+     "image": "PS2-Versions.jpg", "headline": "7 of 7", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Was The PS2 A Military Weapon? 🚨",
+    "description": "In 2000, Japan put the PS2 under export control, and a rumour said PS2s were being bought for military computers. The rumour was never proven.\nThat's 1 of 7 PS2 secrets. Watch the full video on the channel.\n\n#Shorts #PS2 #PlayStation\n\nPhotos (Wikimedia Commons): Emotion Engine by Crazyblocks (CC BY-SA 4.0); consoles by Evan-Amos (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["ps2", "playstation 2", "emotion engine", "ps2 weapon", "ps2 export control", "ps2 secrets", "playstation history"]
+  }
+}

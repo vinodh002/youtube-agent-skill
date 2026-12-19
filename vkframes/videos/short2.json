@@ -1,0 +1,27 @@
+{
+  "id": "short2-ps2-linux",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"say": "Before the PS3, Sony sold a kit that turned your PS2 into a computer.",
+     "image": "PS2-Linux-Setup.jpg", "headline": "Not a hack", "zoom": "in"},
+    {"say": "Why did you never hear about it?",
+     "image": "PS2-Fat-Console-Set.jpg", "headline": "Wait, what?", "zoom": "out"},
+    {"say": "It was called Linux for PlayStation 2.",
+     "image": "PS2-Linux-Contents.jpg", "headline": "Official from Sony", "crop": [0.15, 0.2, 0.75, 0.6], "zoom": "in"},
+    {"say": "A keyboard, a mouse, a hard drive and the software, so you could write your own programs on a games console.",
+     "image": "PS2-Linux-Contents.jpg", "headline": "Everything in the box", "zoom": "out"},
+    {"say": "You never saw it because it wasn't made for players. It was made for people who wanted to code.",
+     "image": "PS2-Linux-Setup.jpg", "headline": "Made for coders", "crop": [0.2, 0.25, 0.8, 0.95], "zoom": "in"},
+    {"say": "Sony even tried it again on the PS3, then removed it with an update.",
+     "image": "PS3-Consoles-Set.jpg", "headline": "Tried again", "stamp": "Removed", "zoom": "in"},
+    {"say": "That's one of seven secrets your PS2 kept. The full list is on the channel.",
+     "image": "PS2-Versions.jpg", "headline": "4 of 7", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Your PS2 Could Become A PC! 🤯",
+    "description": "Sony officially sold a kit that turned the PS2 into a Linux computer, with a keyboard, mouse and hard drive.\nThat's 1 of 7 PS2 secrets. Watch the full video on the channel.\n\n#Shorts #PS2 #PlayStation\n\nPhotos (Wikimedia Commons): PS2 Linux kit by Colin Keigher (CC BY 2.5); consoles by Evan-Amos (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["ps2", "playstation 2", "ps2 linux", "linux for playstation 2", "ps2 secrets", "playstation history", "retro gaming"]
+  }
+}

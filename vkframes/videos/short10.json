@@ -1,0 +1,23 @@
+{
+  "id": "short10-ps1-black-discs",
+  "format": "short", "voice": "en-US-AndrewNeural", "rate": "+8%",
+  "scenes": [
+    {"say": "Your PS1 games were black on the bottom. But why?",
+     "image": "PSX-Console-wController.jpg", "headline": "Black discs?", "zoom": "in"},
+    {"say": "Every other CD was silver. PlayStation discs weren't.",
+     "card": "Silver vs black", "headline": "Different", "zoom": "in"},
+    {"say": "Lots of players believed black meant the disc couldn't be copied.",
+     "card": "Copy-proof?", "headline": "The rumour", "zoom": "in"},
+    {"say": "That was a myth. Normal computer CD drives could still read them.",
+     "card": "Copy-proof? Myth.", "headline": "The truth", "stamp": "Myth", "zoom": "in"},
+    {"say": "What black did do was make a real PlayStation game easy to spot.",
+     "image": "PSX-Console-wController.jpg", "headline": "Easy to spot", "zoom": "out"},
+    {"say": "More PS1 secrets are on the channel.",
+     "image": "PSX-Memory-Card.jpg", "headline": "More secrets", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Why Were PS1 Games Black? 🤔",
+    "description": "PlayStation discs were black on the bottom. Many players believed that made them copy-proof, but computer CD drives could still read them. The black look mainly made real PlayStation games easy to spot.\n\n#Shorts #PlayStation #PS1\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+    "tags": ["ps1 black discs", "why are ps1 discs black", "playstation 1", "ps1 secrets", "retro gaming"]
+  }
+}

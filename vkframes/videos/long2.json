@@ -1,0 +1,75 @@
+{
+  "id": "long2-xbox-7-secrets",
+  "format": "long",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "scenes": [
+    {"chapter": "Named after Windows code",
+     "say": "Your 2001 Xbox was named after a piece of Windows code. But why?",
+     "image": "Xbox-console.jpg", "headline": "The original Xbox", "zoom": "in"},
+    {"say": "And that's only the first of seven secrets this big black box kept from you.",
+     "card": "7 secrets", "headline": "Your Xbox kept", "zoom": "in"},
+
+    {"chapter": "Secret 1: The name",
+     "say": "Inside Microsoft, the console started life as the DirectX Box.",
+     "card": "DirectX Box", "headline": "Secret 1", "zoom": "in"},
+    {"say": "DirectX was the Windows software that let PC games talk to graphics cards. The console was built around it.",
+     "card": "DirectX = Windows graphics", "headline": "What it means", "zoom": "in"},
+    {"say": "People called it the DirectX Box for so long that the short version stuck. DirectX Box became Xbox.",
+     "image": "Xbox-console.jpg", "headline": "DirectX Box = Xbox", "zoom": "out"},
+
+    {"chapter": "Secret 2: A PC in disguise",
+     "say": "That name was a clue. Under the plastic, the Xbox was very close to a PC.",
+     "image": "Xbox-Console-wDuke-R.jpg", "headline": "Secret 2", "zoom": "in"},
+    {"say": "It ran on an Intel Pentium Three style processor and an Nvidia graphics chip. The same kind of parts you'd find in a computer at the time.",
+     "card": "Intel CPU + Nvidia graphics", "headline": "PC parts inside", "zoom": "in"},
+
+    {"chapter": "Secret 3: The built-in hard drive",
+     "say": "And it had something no PlayStation 2 came with in the box. A hard drive, built in.",
+     "image": "Xbox-console.jpg", "headline": "Secret 3", "zoom": "in"},
+    {"say": "No memory card needed for most games. Saves, downloads and more went straight onto the drive inside.",
+     "card": "No memory card needed", "headline": "Built in", "zoom": "in"},
+
+    {"chapter": "Secret 4: Your own music in games",
+     "say": "That hard drive unlocked a feature people forget. You could copy your music CDs onto the Xbox.",
+     "image": "Xbox-Console-wDuke-R.jpg", "headline": "Secret 4", "zoom": "in"},
+    {"say": "And some games let you race or fight to your own playlist instead of the game's soundtrack.",
+     "card": "Your music. Your game.", "headline": "Custom soundtracks", "zoom": "in"},
+
+    {"chapter": "Secret 5: The Duke",
+     "say": "Now look at the controller that came with it. This is the Duke.",
+     "image": "Xbox-Controller-Duke-FL.jpg", "headline": "Secret 5", "zoom": "in"},
+    {"say": "It was huge, and players complained about the size from the start.",
+     "image": "Xbox-Controller-Duke-FL.jpg", "headline": "Too big?", "crop": [0.1, 0.05, 0.9, 0.9], "zoom": "in"},
+    {"say": "In Japan, the Xbox came with a smaller pad instead, called Controller S. It worked so well that it soon replaced the Duke everywhere.",
+     "image": "Xbox-s-controller.jpg", "headline": "Controller S", "zoom": "out"},
+
+    {"chapter": "Secret 6: Broadband only",
+     "say": "In November 2002, Xbox Live launched. And Microsoft made a bold bet.",
+     "card": "Xbox Live, 2002", "headline": "Secret 6", "zoom": "in"},
+    {"say": "There was no modem and no dial-up. Xbox Live was broadband only, at a time when most homes didn't have broadband yet.",
+     "card": "No dial-up. Broadband only.", "headline": "The bet", "zoom": "in"},
+
+    {"chapter": "Secret 7: The day it went dark",
+     "say": "And the last secret. On April 15, 2010, Xbox Live for the original Xbox was switched off.",
+     "card": "April 15, 2010", "headline": "Secret 7", "zoom": "in"},
+    {"say": "Games like Halo 2 lost their online play. They still worked offline, but the servers were gone.",
+     "card": "Halo 2 online: offline", "headline": "Lights out", "stamp": "Shut down", "zoom": "in"},
+    {"say": "Today, fans keep those games online with unofficial replacement services they run themselves.",
+     "image": "Xbox-console.jpg", "headline": "Fans kept it alive", "zoom": "out"},
+
+    {"chapter": "The answer",
+     "say": "So that's the answer to the opening question. The Xbox was named after DirectX, the Windows graphics software it was built around.",
+     "image": "Xbox-Console-wDuke-R.jpg", "headline": "The answer", "zoom": "in"},
+    {"say": "A PC in disguise, with a hard drive, your own music, and a controller too big for Japan.",
+     "image": "Xbox-console.jpg", "headline": "The first Xbox", "zoom": "out"},
+    {"say": "If you grew up with one of these, the next video has the secrets of the PlayStation 2.",
+     "card": "Watch next", "headline": "VK Frames", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "The Original Xbox Hid These 7 Secrets 🎮",
+    "description": "7 true secrets of the original Xbox, starting with why Microsoft named it after a piece of Windows code.\nFrom the giant Duke controller to the day Halo 2 online went dark.\n\nCHAPTERS\n{chapters}\n\nThis video is for anyone who grew up with the original Xbox. No technical knowledge needed.\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["original xbox", "xbox", "xbox secrets", "xbox duke controller", "directx box", "xbox live", "halo 2", "retro gaming", "xbox history"],
+    "first_comment": "Did you have the Duke or the Controller S? 👇"
+  }
+}

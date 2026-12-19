@@ -1,0 +1,23 @@
+{
+  "id": "short8-nintendo-betrayal",
+  "format": "short", "voice": "en-US-AndrewNeural", "rate": "+8%",
+  "scenes": [
+    {"say": "Your PlayStation only exists because Nintendo betrayed Sony. Here's how.",
+     "image": "NintendoPS-Proto-3.jpg", "headline": "Betrayed", "zoom": "in"},
+    {"say": "Sony was building a CD drive for the Super Nintendo, called the Play Station.",
+     "image": "NintendoPS-Proto-1.jpg", "headline": "The Play Station", "zoom": "in"},
+    {"say": "In 1991, Sony showed it off in Las Vegas.",
+     "card": "CES 1991", "headline": "The big reveal", "zoom": "in"},
+    {"say": "The very next day, Nintendo announced a deal with Philips instead.",
+     "card": "Nintendo picks Philips", "headline": "The next day", "stamp": "Betrayed", "zoom": "in"},
+    {"say": "So Sony built its own console. The PlayStation.",
+     "image": "PSX-Console-wController.jpg", "headline": "Sony's revenge", "zoom": "out"},
+    {"say": "It became the first console ever to ship a hundred million units. More PS1 secrets are on the channel.",
+     "card": "100,000,000", "headline": "Who won?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Nintendo Betrayed Sony. Then This Happened 😳",
+    "description": "Sony was building a CD drive for the Super Nintendo. At CES 1991, Nintendo announced a deal with Philips the next day, so Sony built the PlayStation itself.\nWatch the full PS1 secrets video on the channel.\n\n#Shorts #PlayStation #Nintendo\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+    "tags": ["nintendo playstation", "sony nintendo", "ps1 history", "snes cd", "playstation 1", "retro gaming"]
+  }
+}

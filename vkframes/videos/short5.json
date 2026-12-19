@@ -1,0 +1,25 @@
+{
+  "id": "short5-xbox-duke",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"say": "Your first Xbox controller was so big that Japan got a different one. Why?",
+     "image": "Xbox-Controller-Duke-FL.jpg", "headline": "Too big?", "zoom": "in"},
+    {"say": "This is the Duke. It came with the original Xbox almost everywhere.",
+     "image": "Xbox-Console-wDuke-R.jpg", "headline": "Meet the Duke", "zoom": "out"},
+    {"say": "Players complained about its size from day one.",
+     "image": "Xbox-Controller-Duke-FL.jpg", "headline": "Huge", "crop": [0.1, 0.05, 0.9, 0.9], "zoom": "in"},
+    {"say": "So in Japan, the Xbox shipped with a smaller pad instead, called Controller S.",
+     "image": "Xbox-s-controller.jpg", "headline": "Controller S", "zoom": "in"},
+    {"say": "It worked so well that it soon replaced the Duke everywhere.",
+     "image": "Xbox-s-controller.jpg", "headline": "The Duke is gone", "stamp": "Replaced", "zoom": "out"},
+    {"say": "That's one of seven secrets the original Xbox kept. The full list is on the channel.",
+     "image": "Xbox-console.jpg", "headline": "5 of 7", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "The Xbox Controller Too Big For Japan 😱",
+    "description": "The original Xbox 'Duke' controller was so big that Japan got the smaller Controller S instead, which later replaced the Duke everywhere.\nThat's 1 of 7 Xbox secrets. Watch the full video on the channel.\n\n#Shorts #Xbox #RetroGaming\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["xbox duke", "xbox duke controller", "controller s", "original xbox", "xbox secrets", "retro gaming"]
+  }
+}

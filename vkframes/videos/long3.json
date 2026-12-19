@@ -1,0 +1,71 @@
+{
+  "id": "long3-ps1-7-secrets",
+  "format": "long",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "scenes": [
+    {"chapter": "Built for Nintendo?",
+     "say": "Your first PlayStation was supposed to be a Nintendo. So what happened?",
+     "image": "NintendoPS-Proto-3.jpg", "headline": "A Nintendo PlayStation?", "zoom": "in"},
+    {"say": "That's only the first of seven secrets the grey box kept from you.",
+     "image": "PSX-Console-wController.jpg", "headline": "7 secrets", "zoom": "out"},
+
+    {"chapter": "Secret 1: A Nintendo add-on",
+     "say": "Before the PlayStation was its own console, Sony was building a CD drive for the Super Nintendo.",
+     "card": "Sony + Nintendo", "headline": "Secret 1", "zoom": "in"},
+    {"say": "It was called the Play Station. A Super Nintendo with a CD drive, made by Sony.",
+     "image": "NintendoPS-Proto-1.jpg", "headline": "The Play Station", "zoom": "in"},
+
+    {"chapter": "Secret 2: The betrayal",
+     "say": "In 1991, Sony showed it off at a big electronics show in Las Vegas.",
+     "card": "CES 1991", "headline": "Secret 2", "zoom": "in"},
+    {"say": "And the very next day, Nintendo announced a deal with Philips instead.",
+     "card": "Nintendo picks Philips", "headline": "The next day", "stamp": "Betrayed", "zoom": "in"},
+
+    {"chapter": "Secret 3: Sony's revenge",
+     "say": "So Sony did something nobody expected. It kept going alone, and built its own console.",
+     "image": "PSX-Console-wController.jpg", "headline": "Secret 3", "zoom": "in"},
+    {"say": "In December 1994, the PlayStation launched in Japan. Nintendo's partner had become its biggest rival.",
+     "card": "December 1994", "headline": "Launch day", "zoom": "in"},
+
+    {"chapter": "Secret 4: The $360,000 prototype",
+     "say": "But one of those Nintendo PlayStation prototypes survived.",
+     "image": "NintendoPS-Proto-3.jpg", "headline": "Secret 4", "zoom": "in"},
+    {"say": "It turned up in a bankruptcy auction lot. And in 2020, it sold for three hundred and sixty thousand dollars.",
+     "card": "$360,000", "headline": "Sold in 2020", "zoom": "in"},
+    {"say": "It still works. It even plays music CDs.",
+     "image": "NintendoPS-Proto-2.jpg", "headline": "It still works", "crop": [0.25, 0.4, 0.75, 1.0], "zoom": "out"},
+
+    {"chapter": "Secret 5: The black discs",
+     "say": "Now remember the discs. PlayStation games were black on the bottom.",
+     "card": "Black discs", "headline": "Secret 5", "zoom": "in"},
+    {"say": "Lots of players believed black discs couldn't be copied. That was a myth. Normal computer CD drives could still read them.",
+     "card": "Copy-proof? Myth.", "headline": "The truth", "stamp": "Myth", "zoom": "in"},
+    {"say": "What black did do was make a real PlayStation game easy to spot.",
+     "image": "PSX-Console-wController.jpg", "headline": "Easy to spot", "zoom": "out"},
+
+    {"chapter": "Secret 6: 15 blocks",
+     "say": "Then there's the memory card. Every save you ever made lived on this.",
+     "image": "PSX-Memory-Card.jpg", "headline": "Secret 6", "zoom": "in"},
+    {"say": "It held one megabit. That's 128 kilobytes, split into 15 blocks. A single photo on your phone is bigger.",
+     "card": "128 KB. 15 blocks.", "headline": "That's all", "zoom": "in"},
+
+    {"chapter": "Secret 7: 100 million",
+     "say": "And the last secret. The PlayStation became the first console in history to ship one hundred million units.",
+     "card": "100,000,000", "headline": "Secret 7", "zoom": "in"},
+    {"say": "Not bad for a machine that started as a Nintendo add-on.",
+     "image": "PSX-Console-wController.jpg", "headline": "First ever", "zoom": "out"},
+
+    {"chapter": "The answer",
+     "say": "So that's the answer. Nintendo walked away, Sony built the PlayStation alone, and it outsold everything before it.",
+     "image": "NintendoPS-Proto-3.jpg", "headline": "The answer", "zoom": "in"},
+    {"say": "If you grew up with one, the next video has the secrets of the PlayStation 2.",
+     "card": "Watch next", "headline": "VK Frames", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Your PS1 Was Almost A Nintendo 😳",
+    "description": "7 true secrets of the original PlayStation, starting with the Nintendo console it almost was.\nFrom the $360,000 prototype to the 15-block memory card.\n\nCHAPTERS\n{chapters}\n\nThis video is for anyone who grew up with a PS1. No technical knowledge needed.\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+    "tags": ["ps1", "playstation 1", "ps1 secrets", "nintendo playstation", "playstation history", "snes cd", "ps1 memory card", "retro gaming", "psx"],
+    "first_comment": "What was the first PS1 game you ever played? 👇"
+  }
+}

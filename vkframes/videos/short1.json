@@ -1,0 +1,29 @@
+{
+  "id": "short1-ps1-inside-ps2",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"say": "Your PS2 never emulated PS1 games. It had a real PS1 chip inside.",
+     "image": "PS2-Fat-Console-Set.jpg", "headline": "Hidden console", "zoom": "in"},
+    {"say": "But why did modern consoles lose it?",
+     "image": "PS2-Fat-Console-Set.jpg", "headline": "So where did it go?", "zoom": "out"},
+    {"say": "Early PS2 models carried the PS1's own processor, right on the motherboard.",
+     "image": "PS2-SCPH-30001-Motherboard.jpg", "headline": "Inside the PS2", "zoom": "in"},
+    {"say": "In PS2 games, it worked quietly in the background, running the controllers and the memory card.",
+     "image": "PS2-SCPH-30001-Motherboard.jpg", "headline": "Working in secret", "zoom": "out"},
+    {"say": "Put a PS1 disc in, and it became a PS1 again.",
+     "image": "PSX-Console-wController.jpg", "headline": "It turns into this", "zoom": "in"},
+    {"say": "Sony did the same trick with early PS3s and the PS2.",
+     "image": "PS3-Consoles-Set.jpg", "headline": "Same trick again", "zoom": "in"},
+    {"say": "Then they took it out, because putting an old console inside a new one costs money.",
+     "image": "PS3-Consoles-Set.jpg", "headline": "Then it vanished", "stamp": "Removed", "zoom": "out"},
+    {"say": "That's one of seven secrets your PS2 kept. The full list is on the channel.",
+     "image": "PS2-Versions.jpg", "headline": "1 of 7", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Your PS2 Had A PS1 Hiding Inside It! 🎮",
+    "description": "Your PS2 never emulated PS1 games. Early models had the real PS1 processor inside.\nThat's 1 of 7 PS2 secrets. Watch the full video on the channel.\n\n#Shorts #PS2 #PlayStation\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["ps2", "playstation 2", "ps1", "ps2 secrets", "backwards compatibility", "playstation history", "retro gaming"]
+  }
+}

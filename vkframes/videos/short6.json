@@ -1,0 +1,25 @@
+{
+  "id": "short6-halo2-online-died",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"say": "On April 15, 2010, Halo 2 online went dark. But why?",
+     "card": "April 15, 2010", "headline": "Game over", "zoom": "in"},
+    {"say": "Xbox Live launched for the original Xbox in 2002. Broadband only. No dial-up at all.",
+     "image": "Xbox-console.jpg", "headline": "Xbox Live, 2002", "zoom": "in"},
+    {"say": "Eight years later, Microsoft switched it off for original Xbox games, because the service was changing in ways those old games couldn't handle.",
+     "card": "Original Xbox Live: switched off", "headline": "The reason", "zoom": "in"},
+    {"say": "Halo 2 and every other original Xbox game lost online play. They still worked offline, but the servers were gone.",
+     "image": "Xbox-Console-wDuke-R.jpg", "headline": "Lights out", "stamp": "Shut down", "zoom": "out"},
+    {"say": "Today, fans keep those games online with unofficial servers they run themselves.",
+     "image": "Xbox-console.jpg", "headline": "Fans kept it alive", "zoom": "in"},
+    {"say": "That's one of seven secrets the original Xbox kept. The full list is on the channel.",
+     "image": "Xbox-console.jpg", "headline": "7 of 7", "zoom": "out"}
+  ],
+  "upload": {
+    "title": "The Day Halo 2 Online Went Dark 💀",
+    "description": "On April 15, 2010, Microsoft switched off Xbox Live for original Xbox games, and Halo 2 lost its online play.\nThat's 1 of 7 Xbox secrets. Watch the full video on the channel.\n\n#Shorts #Xbox #Halo2\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["halo 2", "halo 2 online", "xbox live", "original xbox", "xbox secrets", "retro gaming"]
+  }
+}

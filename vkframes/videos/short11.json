@@ -1,0 +1,23 @@
+{
+  "id": "short11-ps1-15-blocks",
+  "format": "short", "voice": "en-US-AndrewNeural", "rate": "+8%",
+  "scenes": [
+    {"say": "Every PS1 save you ever made fit in less space than one photo. How?",
+     "image": "PSX-Memory-Card.jpg", "headline": "Tiny", "zoom": "in"},
+    {"say": "This is the PlayStation memory card.",
+     "image": "PSX-Memory-Card.jpg", "headline": "The memory card", "zoom": "out"},
+    {"say": "It held one megabit. That's just 128 kilobytes.",
+     "card": "128 KB", "headline": "That's all", "zoom": "in"},
+    {"say": "Split into 15 blocks. Some games needed several blocks for one save.",
+     "card": "15 blocks", "headline": "Card full", "stamp": "Full", "zoom": "in"},
+    {"say": "A single photo on your phone today is bigger than the whole card.",
+     "card": "1 photo > 1 card", "headline": "Today", "zoom": "in"},
+    {"say": "More PS1 secrets are on the channel.",
+     "image": "PSX-Console-wController.jpg", "headline": "More secrets", "zoom": "out"}
+  ],
+  "upload": {
+    "title": "Your PS1 Memory Card Was THIS Small 😱",
+    "description": "The PlayStation memory card held 1 megabit, just 128 KB, split into 15 blocks. One phone photo today is bigger than the whole card.\n\n#Shorts #PlayStation #PS1\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+    "tags": ["ps1 memory card", "playstation memory card", "15 blocks", "playstation 1", "retro gaming"]
+  }
+}

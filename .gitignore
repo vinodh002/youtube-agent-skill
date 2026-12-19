@@ -1,0 +1,5 @@
+# Render work files (big, rebuilt any time). Finished sets live in vkframes/to-upload/.
+vkframes/output/
+__pycache__/
+*.pyc
+.claude/settings.local.json

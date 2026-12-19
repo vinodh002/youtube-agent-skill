@@ -1,0 +1,51 @@
+{
+  "id": "demo-two-voices",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "say": "Wait. Why were my PS1 games black on the bottom?",
+      "image": "PSX-Console-wController.jpg",
+      "headline": "Black discs?",
+      "zoom": "in",
+      "voice": "asker"
+    },
+    {
+      "say": "Every other CD was silver. PlayStation discs weren't.",
+      "card": "Silver vs black",
+      "headline": "Different",
+      "zoom": "in"
+    },
+    {
+      "say": "Everyone said black discs couldn't be copied. Right?",
+      "card": "Copy-proof?",
+      "headline": "The rumour",
+      "zoom": "in",
+      "voice": "asker"
+    },
+    {
+      "say": "That was a myth. Normal computer CD drives could still read them.",
+      "card": "Copy-proof? Myth.",
+      "headline": "The truth",
+      "stamp": "Myth",
+      "zoom": "in"
+    },
+    {
+      "say": "What black did do was make a real PlayStation game easy to spot.",
+      "image": "PSX-Console-wController.jpg",
+      "headline": "Easy to spot",
+      "zoom": "out"
+    },
+    {
+      "say": "More PS1 secrets are on the channel.",
+      "image": "PSX-Memory-Card.jpg",
+      "headline": "More secrets",
+      "zoom": "in"
+    }
+  ],
+  "cast": {
+    "narrator": "en-US-AndrewNeural",
+    "asker": "en-US-AvaNeural"
+  }
+}

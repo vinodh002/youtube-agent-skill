@@ -1,0 +1,23 @@
+{
+  "id": "short9-360k-prototype",
+  "format": "short", "voice": "en-US-AndrewNeural", "rate": "+8%",
+  "scenes": [
+    {"say": "This grey box sold for three hundred and sixty thousand dollars. Why?",
+     "image": "NintendoPS-Proto-3.jpg", "headline": "$360,000?", "zoom": "in"},
+    {"say": "It's a Nintendo PlayStation. A Super Nintendo with a CD drive, made by Sony.",
+     "image": "NintendoPS-Proto-1.jpg", "headline": "Nintendo + Sony", "zoom": "in"},
+    {"say": "Nintendo cancelled the deal, so it never went on sale.",
+     "card": "Never released", "headline": "Cancelled", "stamp": "Cancelled", "zoom": "in"},
+    {"say": "But this prototype survived, and turned up in a bankruptcy auction lot.",
+     "image": "NintendoPS-Proto-2.jpg", "headline": "It survived", "crop": [0.25, 0.4, 0.75, 1.0], "zoom": "in"},
+    {"say": "In 2020, it sold for three hundred and sixty thousand dollars. And it still plays music CDs.",
+     "card": "$360,000", "headline": "Sold in 2020", "zoom": "in"},
+    {"say": "More PS1 secrets are on the channel.",
+     "image": "PSX-Console-wController.jpg", "headline": "More secrets", "zoom": "out"}
+  ],
+  "upload": {
+    "title": "This Console Sold For $360,000 💰",
+    "description": "The Nintendo PlayStation, a Super Nintendo with a Sony CD drive, was never released. One prototype survived and sold at auction in 2020 for $360,000.\nWatch the full PS1 secrets video on the channel.\n\n#Shorts #PlayStation #Nintendo\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+    "tags": ["nintendo playstation", "nintendo playstation prototype", "rare console", "playstation history", "retro gaming"]
+  }
+}

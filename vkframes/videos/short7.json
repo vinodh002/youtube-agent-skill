@@ -1,0 +1,25 @@
+{
+  "id": "short7-ps-buttons-japan",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"say": "In Japan, you never press X to confirm. But why do PlayStation buttons flip?",
+     "image": "PSX-Original-Controller.jpg", "headline": "Wrong button?", "zoom": "in"},
+    {"say": "Sony's designer, Teiyu Goto, gave every button a meaning.",
+     "image": "PSX-Original-Controller.jpg", "headline": "Every shape means something", "crop": [0.55, 0.1, 1.0, 0.7], "zoom": "in"},
+    {"say": "Circle means yes. Cross means no. In Japan, that's exactly how they're used.",
+     "card": "Circle = yes. Cross = no.", "headline": "The original plan", "zoom": "in"},
+    {"say": "Triangle is your viewpoint, like your head looking forward. Square is a sheet of paper, for menus.",
+     "card": "Triangle = view. Square = menu.", "headline": "The other two", "zoom": "in"},
+    {"say": "But in the West, players were used to pressing X to confirm, so many games flipped it.",
+     "image": "PSX-DualShock-Controller.jpg", "headline": "Then it flipped", "stamp": "Swapped", "zoom": "out"},
+    {"say": "Same controller. Opposite meaning. Depending on where you grew up.",
+     "image": "PSX-DualShock-Controller.jpg", "headline": "Which one were you?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Why Japan Presses O To Confirm 🎮",
+    "description": "PlayStation designer Teiyu Goto gave each button a meaning: circle is yes, cross is no, triangle is your viewpoint and square is a sheet of paper for menus. In the West, many games swapped confirm to X.\n\n#Shorts #PlayStation #RetroGaming\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["playstation buttons", "playstation button meaning", "circle confirm japan", "teiyu goto", "ps1 controller", "retro gaming"]
+  }
+}

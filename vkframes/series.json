@@ -1,0 +1,177 @@
+{
+  "_note": "Claude's registry. Every episode made and every fact used is recorded here so nothing repeats. make_batch.py adds episodes; Claude adds used facts when writing scripts.",
+  "series": [
+    {
+      "id": "console-secrets",
+      "name": "Console Secrets",
+      "pitch": "7 true secrets of one childhood console per episode, plus Shorts for each secret.",
+      "cast": {
+        "narrator": "en-US-AndrewNeural",
+        "asker": "en-US-AvaNeural"
+      },
+      "status": "running",
+      "made_by": "Claude",
+      "episodes": [
+        {
+          "n": 1,
+          "topic": "Xbox (original)",
+          "dates": "18–22 Dec 2026",
+          "how": "Scheduled by Claude",
+          "videos": [
+            "long2",
+            "short4",
+            "short5",
+            "short6"
+          ]
+        },
+        {
+          "n": 2,
+          "topic": "PlayStation 2",
+          "dates": "24–29 Dec 2026",
+          "how": "Scheduled by Claude",
+          "videos": [
+            "long1",
+            "short1",
+            "short2",
+            "short3"
+          ]
+        },
+        {
+          "n": 3,
+          "topic": "PlayStation 1",
+          "dates": "30 Dec 2026 – 3 Jan 2027",
+          "how": "You upload (page)",
+          "videos": [
+            "long3",
+            "short8",
+            "short9",
+            "short10",
+            "short11"
+          ],
+          "batch": "2026-12-30-ps1-secrets"
+        }
+      ],
+      "next_topics": [
+        "Nintendo GameCube",
+        "Game Boy",
+        "PSP",
+        "Nintendo 64",
+        "Sega Dreamcast",
+        "Xbox 360",
+        "PlayStation 3",
+        "Nintendo DS",
+        "Wii",
+        "Super Nintendo",
+        "Sega Genesis / Mega Drive"
+      ]
+    },
+    {
+      "id": "forgotten-accessories",
+      "name": "Forgotten Gaming Gadgets",
+      "pitch": "The weird add-ons you (or your cousin) owned: what they did and why they vanished.",
+      "cast": {
+        "narrator": "en-US-BrianNeural",
+        "asker": "en-US-EmmaNeural"
+      },
+      "status": "new",
+      "made_by": "Claude",
+      "episodes": [],
+      "next_topics": [
+        "PlayStation EyeToy",
+        "Game Boy Camera",
+        "Wii Balance Board",
+        "Nintendo Power Glove",
+        "R.O.B. the robot",
+        "Xbox Kinect",
+        "N64 Rumble Pak"
+      ]
+    },
+    {
+      "id": "gaming-myths",
+      "name": "Gaming Myths: True or False?",
+      "pitch": "One childhood gaming myth per Short, checked against real sources.",
+      "cast": {
+        "narrator": "en-US-GuyNeural",
+        "asker": "en-US-JennyNeural"
+      },
+      "status": "new",
+      "made_by": "Claude",
+      "episodes": [],
+      "next_topics": [
+        "Blowing into cartridges fixed them",
+        "Flipping a PS1 upside down made it work",
+        "Xbox 360 Red Ring of Death",
+        "Wii remotes broke TVs"
+      ]
+    },
+    {
+      "id": "console-wars",
+      "name": "Console Wars Stories",
+      "pitch": "The real business battles behind the consoles you grew up with.",
+      "cast": {
+        "narrator": "en-US-ChristopherNeural",
+        "asker": "en-US-AriaNeural"
+      },
+      "status": "new",
+      "made_by": "Claude",
+      "episodes": [],
+      "next_topics": [
+        "Sega vs Nintendo in the 90s",
+        "PS2 vs Dreamcast",
+        "Xbox 360 vs PS3",
+        "Why Sega stopped making consoles"
+      ]
+    },
+    {
+      "id": "gta5-walkthrough",
+      "name": "GTA 5 Walkthrough",
+      "pitch": "Your own gameplay series. Claude does not make these, only tracks the schedule.",
+      "cast": {},
+      "status": "paused until April",
+      "made_by": "You",
+      "episodes": [
+        {
+          "n": "11–24",
+          "topic": "Parts 11–24 (long + Shorts)",
+          "dates": "1–28 Apr 2027",
+          "how": "Moved to April by Claude",
+          "videos": []
+        }
+      ],
+      "next_topics": [
+        "Part 25"
+      ]
+    }
+  ],
+  "standalone": [
+    {
+      "topic": "PlayStation button meanings (Japan presses O)",
+      "date": "22 Dec 2026",
+      "video": "short7"
+    }
+  ],
+  "used_facts": [
+    "Xbox: named after DirectX (DirectX Box)",
+    "Xbox: PC-like parts (Intel CPU, Nvidia GPU)",
+    "Xbox: built-in hard drive",
+    "Xbox: custom soundtracks from CDs",
+    "Xbox: Duke controller too big, Controller S from Japan",
+    "Xbox: Live broadband only (2002)",
+    "Xbox: original Xbox Live shut down 15 Apr 2010 (Halo 2)",
+    "PS buttons: Teiyu Goto meanings, O confirm in Japan",
+    "PS2: plays PS1 games (PS1 chip inside)",
+    "PS2: Linux kit",
+    "PS2: Iraq military rumour (unproven)",
+    "PS2: startup towers show launched games",
+    "PS2: Japan export control / weapons list (April 2000)",
+    "PS2: DVD player helped sales",
+    "PS2: long life (refused to die)",
+    "PS1: started as SNES CD add-on (Nintendo PlayStation)",
+    "PS1: Nintendo announced Philips deal at CES 1991",
+    "PS1: launched Japan Dec 1994",
+    "PS1: Nintendo PlayStation prototype sold $360,000 in 2020",
+    "PS1: black discs, copy-proof was a myth",
+    "PS1: memory card 128 KB / 15 blocks",
+    "PS1: first console to ship 100 million"
+  ]
+}

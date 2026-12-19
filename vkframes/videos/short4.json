@@ -1,0 +1,25 @@
+{
+  "id": "short4-xbox-name",
+  "format": "short",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"say": "Your 2001 Xbox was named after a piece of Windows code. But why?",
+     "image": "Xbox-console.jpg", "headline": "Hidden name", "zoom": "in"},
+    {"say": "Inside Microsoft, it started life as the DirectX Box.",
+     "card": "DirectX Box", "headline": "The first name", "zoom": "in"},
+    {"say": "DirectX was the Windows software that let PC games talk to graphics cards, and the console was built around it.",
+     "card": "DirectX = Windows graphics", "headline": "What it means", "zoom": "in"},
+    {"say": "People said DirectX Box for so long that the short version stuck.",
+     "image": "Xbox-Console-wDuke-R.jpg", "headline": "Then it stuck", "zoom": "out"},
+    {"say": "DirectX Box. Xbox.",
+     "card": "DirectX Box = Xbox", "headline": "That's it", "zoom": "in"},
+    {"say": "That's one of seven secrets the original Xbox kept. The full list is on the channel.",
+     "image": "Xbox-console.jpg", "headline": "1 of 7", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "What Does 'Xbox' Actually Mean? 🤯",
+    "description": "Inside Microsoft, the original Xbox was the DirectX Box, named after the Windows graphics software it was built around.\nThat's 1 of 7 Xbox secrets. Watch the full video on the channel.\n\n#Shorts #Xbox #RetroGaming\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["xbox", "original xbox", "directx box", "xbox name", "xbox secrets", "retro gaming"]
+  }
+}

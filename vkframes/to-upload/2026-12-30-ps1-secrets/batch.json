@@ -1,0 +1,70 @@
+{
+  "name": "2026-12-30-ps1-secrets",
+  "created": "2026-12-19",
+  "items": [
+    {
+      "day": 1,
+      "date": "2026-12-30",
+      "time": "8:00 PM IST",
+      "kind": "Video",
+      "title": "Your PS1 Was Almost A Nintendo 😳",
+      "description": "7 true secrets of the original PlayStation, starting with the Nintendo console it almost was.\nFrom the $360,000 prototype to the 15-block memory card.\n\nCHAPTERS\n00:00 Built for Nintendo?\n00:08 Secret 1: A Nintendo add-on\n00:19 Secret 2: The betrayal\n00:29 Secret 3: Sony's revenge\n00:41 Secret 4: The $360,000 prototype\n00:55 Secret 5: The black discs\n01:11 Secret 6: 15 blocks\n01:23 Secret 7: 100 million\n01:33 The answer\n\nThis video is for anyone who grew up with a PS1. No technical knowledge needed.\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+      "tags": "ps1, playstation 1, ps1 secrets, nintendo playstation, playstation history, snes cd, ps1 memory card, retro gaming, psx",
+      "pin_comment": "What was the first PS1 game you ever played? 👇",
+      "video": "1_30Dec_long3-ps1-7-secrets.mp4",
+      "thumbnail": "1_30Dec_thumbnail.png"
+    },
+    {
+      "day": 2,
+      "date": "2026-12-31",
+      "time": "8:00 PM IST",
+      "kind": "Short",
+      "title": "Nintendo Betrayed Sony. Then This Happened 😳",
+      "description": "Sony was building a CD drive for the Super Nintendo. At CES 1991, Nintendo announced a deal with Philips the next day, so Sony built the PlayStation itself.\nWatch the full PS1 secrets video on the channel.\n\n#Shorts #PlayStation #Nintendo\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+      "tags": "nintendo playstation, sony nintendo, ps1 history, snes cd, playstation 1, retro gaming",
+      "pin_comment": "",
+      "video": "2_31Dec_short8-nintendo-betrayal.mp4",
+      "thumbnail": null
+    },
+    {
+      "day": 3,
+      "date": "2027-01-01",
+      "time": "8:00 PM IST",
+      "kind": "Short",
+      "title": "This Console Sold For $360,000 💰",
+      "description": "The Nintendo PlayStation, a Super Nintendo with a Sony CD drive, was never released. One prototype survived and sold at auction in 2020 for $360,000.\nWatch the full PS1 secrets video on the channel.\n\n#Shorts #PlayStation #Nintendo\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+      "tags": "nintendo playstation, nintendo playstation prototype, rare console, playstation history, retro gaming",
+      "pin_comment": "",
+      "video": "3_01Jan_short9-360k-prototype.mp4",
+      "thumbnail": null
+    },
+    {
+      "day": 4,
+      "date": "2027-01-02",
+      "time": "8:00 PM IST",
+      "kind": "Short",
+      "title": "Why Were PS1 Games Black? 🤔",
+      "description": "PlayStation discs were black on the bottom. Many players believed that made them copy-proof, but computer CD drives could still read them. The black look mainly made real PlayStation games easy to spot.\n\n#Shorts #PlayStation #PS1\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+      "tags": "ps1 black discs, why are ps1 discs black, playstation 1, ps1 secrets, retro gaming",
+      "pin_comment": "",
+      "video": "4_02Jan_short10-ps1-black-discs.mp4",
+      "thumbnail": null
+    },
+    {
+      "day": 5,
+      "date": "2027-01-03",
+      "time": "8:00 PM IST",
+      "kind": "Short",
+      "title": "Your PS1 Memory Card Was THIS Small 😱",
+      "description": "The PlayStation memory card held 1 megabit, just 128 KB, split into 15 blocks. One phone photo today is bigger than the whole card.\n\n#Shorts #PlayStation #PS1\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain). Nintendo PlayStation prototype photos: Mats Lindh, CC BY 2.0.\nVoice and edit made with AI tools.",
+      "tags": "ps1 memory card, playstation memory card, 15 blocks, playstation 1, retro gaming",
+      "pin_comment": "",
+      "video": "5_03Jan_short11-ps1-15-blocks.mp4",
+      "thumbnail": null
+    }
+  ],
+  "series": "console-secrets",
+  "topic": "PlayStation 1",
+  "episode": 3,
+  "series_name": "Console Secrets"
+}
