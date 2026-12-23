@@ -9,7 +9,7 @@ Usage:
 Output goes to vkframes/output/<id>/ : <id>.mp4, plus a cover frame.
 """
 import asyncio, json, os, subprocess, sys
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 import edge_tts
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -138,8 +138,105 @@ def card_image(sc, W, H, out):
     canvas.save(out, quality=95)
 
 
-def scene_image(sc, W, H, out):
+# ---------- dark style (spec "style": "dark") ----------
+def dark_background(W, H):
+    """Near-black with a red haze behind the subject, like the channel's best Shorts."""
+    bg = Image.new("RGB", (W, H), (6, 6, 12))
+    glow = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(glow).ellipse([-W * 0.2, H * 0.22, W * 1.2, H * 0.7], fill=150)
+    glow = glow.filter(ImageFilter.GaussianBlur(220))
+    return Image.composite(Image.new("RGB", (W, H), (150, 12, 22)), bg, glow)
+
+
+def white_backdrop(photo):
+    """True when the photo is a studio shot on white (corners are near-white)."""
+    px = photo.convert("RGB").load()
+    w, h = photo.size
+    corners = [px[2, 2], px[w - 3, 2], px[2, h - 3], px[w - 3, h - 3]]
+    return sum(min(c) > 225 for c in corners) >= 3
+
+
+def dark_top(d, W, H, sc):
+    """Top bar ('● VK FRAMES' pill and 'GAMING FILES' tag) plus the yellow headline."""
+    vertical = H > W
+    s = 1 if vertical else 0.8
+    pill = font(BODY_FONT, int(34 * s))
+    y0 = int(H * 0.085)
+    d.rounded_rectangle([50, y0, 50 + int(250 * s), y0 + int(60 * s)], radius=30, fill=(0, 0, 0), outline=(230, 30, 40), width=3)
+    d.ellipse([72, y0 + int(22 * s), 72 + int(16 * s), y0 + int(38 * s)], fill=(230, 30, 40))
+    d.text((100, y0 + int(11 * s)), "VK FRAMES", font=pill, fill="white")
+    tag = "GAMING FILES"
+    tw = d.textlength(tag, font=pill)
+    d.rectangle([W - 70 - tw - 30, y0, W - 70, y0 + int(60 * s)], fill=(255, 200, 0))
+    d.text((W - 70 - tw - 15, y0 + int(11 * s)), tag, font=pill, fill="black")
+    if sc.get("headline"):
+        text_block(d, sc["headline"].upper(), font(HEAD_FONT, 112 if vertical else 92), W / 2,
+                   int(H * (0.145 if vertical else 0.19)), W * 0.86, (255, 214, 0), stroke=9)
+
+
+def dark_scene(sc, W, H, out):
+    vertical = H > W
+    canvas = dark_background(W, H)
+    if sc.get("image"):
+        path = os.path.join(IMAGES, sc["image"])
+        photo = Image.open(path).convert("RGB")
+        if sc.get("crop"):
+            l, t, r, b = sc["crop"]
+            pw, ph = photo.size
+            photo = photo.crop((int(l * pw), int(t * ph), int(r * pw), int(b * ph)))
+        box = (int(W * 0.96), int(H * (0.46 if vertical else 0.62)))
+        cy = int(H * (0.47 if vertical else 0.56))
+        if sc.get("framed"):
+            # white object on white: show the photo itself in a red-edged frame
+            fg = ImageOps.contain(photo, (box[0] - 60, box[1] - 60))
+            frame = Image.new("RGB", (fg.width + 16, fg.height + 16), (200, 25, 35))
+            frame.paste(fg, (8, 8))
+            canvas.paste(frame, ((W - frame.width) // 2, cy - frame.height // 2))
+        elif white_backdrop(photo):
+            from make_thumb import cutout
+            tmp = os.path.join(os.path.dirname(out), "_crop.png")
+            photo.save(tmp)
+            obj = cutout(tmp, box)
+            rim = Image.new("RGBA", obj.size, (255, 40, 50, 0))
+            rim.putalpha(obj.getchannel("A").filter(ImageFilter.GaussianBlur(28)).point(lambda a: int(a * 0.8)))
+            pad = 60
+            layer = Image.new("RGBA", (obj.width + pad * 2, obj.height + pad * 2), (0, 0, 0, 0))
+            layer.paste(rim, (pad, pad), rim)
+            layer.paste(obj, (pad, pad), obj)
+            canvas.paste(layer, ((W - layer.width) // 2, cy - layer.height // 2), layer)
+        else:
+            # a real-world photo: full width, darkened, edges fading to black
+            fg = ImageOps.fit(photo, box, method=Image.LANCZOS)
+            fg = ImageEnhance.Brightness(ImageEnhance.Color(fg).enhance(0.75)).enhance(0.8)
+            mask = Image.new("L", fg.size, 0)
+            ImageDraw.Draw(mask).rounded_rectangle([30, 30, fg.width - 30, fg.height - 30], radius=40, fill=255)
+            mask = mask.filter(ImageFilter.GaussianBlur(30))
+            canvas.paste(fg, ((W - fg.width) // 2, cy - fg.height // 2), mask)
+    else:
+        # text card: black panel, red rules, big yellow line
+        d = ImageDraw.Draw(canvas)
+        cw, ch = int(W * 0.9), int(H * (0.3 if vertical else 0.5))
+        cx, top = (W - cw) // 2, int(H * (0.33 if vertical else 0.3))
+        d.rectangle([cx, top, cx + cw, top + ch], fill=(8, 8, 10), outline=(200, 25, 35), width=6)
+        fnt = font(HEAD_FONT, 130 if vertical else 110)
+        lines = wrap(d, sc["card"].upper(), fnt, cw - 100)
+        y = top + (ch - len(lines) * int(fnt.size * 1.08)) // 2
+        for line in lines:
+            w = d.textlength(line, font=fnt)
+            d.text(((W - w) / 2, y), line, font=fnt, fill=(255, 214, 0))
+            y += int(fnt.size * 1.08)
+    d = ImageDraw.Draw(canvas)
+    dark_top(d, W, H, sc)
+    if sc.get("stamp"):
+        st = stamp(sc["stamp"].upper(), 140 if vertical else 110)
+        canvas.paste(st, (int(W - st.width - 60), int(H * (0.6 if vertical else 0.7))), st)
+    canvas.save(out, quality=95)
+
+
+def scene_image(sc, W, H, out, style="classic"):
     """Composite a slightly oversized frame so the zoom never shows an edge."""
+    if style == "dark":
+        return dark_scene(sc, W, H, out)
     if not sc.get("image"):
         return card_image(sc, W, H, out)
     photo = Image.open(os.path.join(IMAGES, sc["image"])).convert("RGB")
@@ -184,10 +281,10 @@ def ass_time(t):
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def captions(all_words, W, H, path):
+def captions(all_words, W, H, path, style="classic"):
     vertical = H > W
-    size = 92 if vertical else 60
-    margin_v = int(H * 0.27) if vertical else 55
+    size = (104 if style == "dark" else 92) if vertical else 60
+    margin_v = int(H * (0.2 if style == "dark" else 0.27)) if vertical else 55
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -247,16 +344,21 @@ def main(spec_path):
         all_words += [(a + t0, b + t0, w) for a, b, w in words]
 
         png = os.path.join(work, f"s{i:02d}.jpg")
-        scene_image(sc, W, H, png)
-        z = ZOOM / dur
-        grow = f"(1+{z:.5f}*t)" if sc.get("zoom", "in") == "in" else f"max(1.002,1+{ZOOM:.3f}-{z:.5f}*t)"
+        style = spec.get("style", "classic")
+        scene_image(sc, W, H, png, style)
+        zoom = 0.14 if style == "dark" else ZOOM
+        z = zoom / dur
+        grow = f"(1+{z:.5f}*t)" if sc.get("zoom", "in") == "in" else f"max(1.002,1+{zoom:.3f}-{z:.5f}*t)"
         vf = (f"scale=w='trunc({W}*{grow}/2)*2':h='trunc({H}*{grow}/2)*2':eval=frame:flags=bicubic,"
               f"crop={W}:{H},setsar=1,format=yuv420p")
+        if style == "dark":   # film grain, light flicker and a vignette
+            vf += ",noise=alls=4:allf=t,eq=brightness='0.015*sin(9*t)',vignette=PI/4.5"
         seg = os.path.join(work, f"s{i:02d}.mp4")
         run(["ffmpeg", "-y", "-loop", "1", "-framerate", str(FPS), "-i", png, "-i", mp3,
              "-filter_complex", f"[0:v]{vf}[v];[1:a]apad=pad_dur={GAP},aresample=48000[a]",
              "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-r", str(FPS),
-             "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "192k", seg])
+             "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "12M", "-bufsize", "24M",
+             "-c:a", "aac", "-b:a", "192k", seg])
         segs.append(seg)
         t0 += duration(seg)
         print(f"scene {i + 1}/{len(spec['scenes'])}: {dur:.1f}s")
@@ -268,11 +370,11 @@ def main(spec_path):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", joined])
 
     ass = os.path.join(work, "captions.ass")
-    captions(all_words, W, H, ass)
+    captions(all_words, W, H, ass, spec.get("style", "classic"))
     final = os.path.join(out, f"{vid}.mp4")
     # run from the work dir so the ass filter gets a plain relative path
     run(["ffmpeg", "-y", "-i", "joined.mp4", "-vf", "ass=captions.ass", "-c:v", "libx264", "-preset",
-         "medium", "-crf", "19", "-c:a", "copy", "-movflags", "+faststart", os.path.abspath(final)], cwd=work)
+         "medium", "-crf", "21", "-maxrate", "8M", "-bufsize", "16M", "-c:a", "copy", "-movflags", "+faststart", os.path.abspath(final)], cwd=work)
     if chapters:
         with open(os.path.join(out, "chapters.txt"), "w", encoding="utf-8") as f:
             for t, name in chapters:

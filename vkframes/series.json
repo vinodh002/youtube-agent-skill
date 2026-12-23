@@ -2,6 +2,45 @@
   "_note": "Claude's registry. Every episode made and every fact used is recorded here so nothing repeats. make_batch.py adds episodes; Claude adds used facts when writing scripts.",
   "series": [
     {
+      "id": "dark-gaming-files",
+      "name": "Dark Gaming Files",
+      "pitch": "Dark, true gaming history in 30-second Shorts: disasters, recalls, secrets companies buried.",
+      "cast": {
+        "narrator": "en-US-ChristopherNeural",
+        "asker": "en-US-MichelleNeural"
+      },
+      "status": "running",
+      "made_by": "Claude",
+      "style": "dark",
+      "episodes": [
+        {
+          "n": 1,
+          "topic": "Gaming disasters and secrets",
+          "dates": "24 Dec 2026 – 30 Dec 2026",
+          "how": "You upload (page)",
+          "videos": [
+            "short12",
+            "short13",
+            "short14",
+            "short15",
+            "short16",
+            "short17",
+            "short18"
+          ],
+          "batch": "2026-12-24-dark-gaming-files"
+        }
+      ],
+      "next_topics": [
+        "Nintendo 64DD: the add-on that flopped",
+        "Virtual Boy: Nintendo's red headache console",
+        "Sony's PSP Go: the console with no discs",
+        "Nintendo's Power Glove disaster",
+        "Sega Saturn's surprise early launch",
+        "N-Gage: Nokia's phone console",
+        "Pokemon episode that sent kids to hospital (Japan 1997)"
+      ]
+    },
+    {
       "id": "console-secrets",
       "name": "Console Secrets",
       "pitch": "7 true secrets of one childhood console per episode, plus Shorts for each secret.",
@@ -109,7 +148,7 @@
       "name": "Console Wars Stories",
       "pitch": "The real business battles behind the consoles you grew up with.",
       "cast": {
-        "narrator": "en-US-ChristopherNeural",
+        "narrator": "en-US-RogerNeural",
         "asker": "en-US-AriaNeural"
       },
       "status": "new",
@@ -172,6 +211,22 @@
     "PS1: Nintendo PlayStation prototype sold $360,000 in 2020",
     "PS1: black discs, copy-proof was a myth",
     "PS1: memory card 128 KB / 15 blocks",
-    "PS1: first console to ship 100 million"
+    "PS1: first console to ship 100 million",
+    "Game Boy survived Gulf War bombing",
+    "Atari E.T. burial, dug up 2014",
+    "PS3 Condor Cluster supercomputer",
+    "Xbox 360 Red Ring of Death $1B+",
+    "Wii remote strap replacement 2006",
+    "PS3 Other OS removed, settlement",
+    "Dreamcast: first built-in modem, Sega quit hardware 2001"
+  ],
+  "channel_history": [
+    "Already on the channel before Claude (do NOT redo these):",
+    "PS2 banned/classified as a weapon (x3), PS2 missiles, PS2 startup towers (x2), PS2 menu secret, secret PS2 date, banned PS2 game inside another disc",
+    "Xbox name / origin (x2), dark secret of Xbox (x3)",
+    "PlayStation button meanings (x2), Nintendo betrayal that built PlayStation",
+    "GTA Vice City: chocolate room, moon trick, ghost light, submarine, Scarface secret, arm-loss mission, creepiest easter eggs",
+    "Ben 10: Alien X, Ghostfreak, scrapped Ultimate Wildmutt, deleted Ben 10 PS2 level",
+    "Resident Evil 4 prototype, Final Fantasy X cut content"
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "short15-red-ring-of-death",
+  "format": "short", "style": "dark", "rate": "+10%", "cast": {"narrator": "en-US-ChristopherNeural", "asker": "en-US-MichelleNeural"},
+  "scenes": [
+    {"say": "Three red lights. If you owned an Xbox 360, you knew what that meant.", "image": "Xbox360-Pro.jpg", "headline": "Three red lights", "zoom": "in"},
+    {"voice": "asker", "say": "The red ring of death?", "card": "Red Ring of Death", "zoom": "in"},
+    {"say": "So many consoles failed that Microsoft had to act in 2007.", "image": "Xbox360-Pro.jpg", "headline": "Too many failures", "zoom": "in"},
+    {"say": "It extended the warranty to three years and promised free repairs.", "card": "3-year warranty", "headline": "Free repairs", "zoom": "in"},
+    {"voice": "asker", "say": "How much did that cost them?", "card": "How much?", "zoom": "in"},
+    {"say": "Microsoft set aside more than one billion dollars.", "card": "Over $1 billion", "headline": "The bill", "stamp": "Ouch", "zoom": "in"},
+    {"say": "One of the most expensive mistakes in console history.", "image": "Xbox360-Pro.jpg", "headline": "A billion-dollar ring", "zoom": "out"},
+    {"voice": "asker", "say": "Did yours get the red ring?", "card": "Did yours?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "The Red Ring That Cost Microsoft $1 Billion 💀",
+    "description": "So many Xbox 360s failed with three flashing red lights that in July 2007 Microsoft extended the warranty to three years and took a charge of $1.05 to $1.15 billion.\n\n#Shorts #Xbox360 #Xbox #GamingHistory\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\n\nVoice and edit made with AI tools.",
+    "tags": ["red ring of death", "xbox 360", "rrod", "xbox 360 red ring", "microsoft", "gaming history", "dark gaming history"]
+  }
+}

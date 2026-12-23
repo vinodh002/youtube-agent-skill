@@ -1,0 +1,19 @@
+{
+  "id": "short17-ps3-linux-removed",
+  "format": "short", "style": "dark", "rate": "+10%", "cast": {"narrator": "en-US-ChristopherNeural", "asker": "en-US-MichelleNeural"},
+  "scenes": [
+    {"say": "Sony removed a feature from your PS3. Then it had to pay for it.", "image": "PS3-Consoles-Set.jpg", "headline": "A feature vanished", "zoom": "in"},
+    {"voice": "asker", "say": "What feature?", "card": "What feature?", "zoom": "in"},
+    {"say": "The first PS3 could install Linux, a full computer system. Sony called it Other OS.", "card": "Other OS", "headline": "A PC inside", "zoom": "in"},
+    {"say": "On April first, 2010, an update took it away. Sony said it was for security.", "card": "April 1, 2010", "headline": "Update 3.21", "stamp": "Removed", "zoom": "in"},
+    {"voice": "asker", "say": "Can they even do that?", "card": "Can they do that?", "zoom": "in"},
+    {"say": "Owners sued. Years later, Sony agreed to a settlement, with payments to US owners of the original PS3.", "card": "Settlement", "headline": "Sony paid", "zoom": "in"},
+    {"say": "Remember the Air Force PS3 supercomputer? It ran Linux through that same feature.", "image": "PS3-Consoles-Set.jpg", "headline": "Connected", "zoom": "out"},
+    {"voice": "asker", "say": "Did you ever use Other OS?", "card": "Did you?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "The PS3 Feature Sony Deleted 🗑️",
+    "description": "The original PS3 could install Linux through a feature called Other OS. Sony removed it with firmware 3.21 on April 1, 2010, citing security. Owners sued, and Sony later agreed to a settlement for US owners of the original model.\n\n#Shorts #PS3 #PlayStation #GamingHistory\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\n\nVoice and edit made with AI tools.",
+    "tags": ["ps3 other os", "ps3 linux", "ps3 lawsuit", "playstation 3", "sony", "gaming history", "dark gaming history"]
+  }
+}

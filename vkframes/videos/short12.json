@@ -1,0 +1,20 @@
+{
+  "id": "short12-gulf-war-gameboy",
+  "format": "short", "style": "dark", "rate": "+10%",
+  "cast": {"narrator": "en-US-ChristopherNeural", "asker": "en-US-MichelleNeural"},
+  "scenes": [
+    {"say": "This Game Boy was in a bombing. And it still turned on.", "image": "GameBoy-GulfWar.jpg", "headline": "It survived a bomb", "zoom": "in"},
+    {"voice": "asker", "say": "Wait. A Game Boy survived a bomb?", "card": "A bomb?", "zoom": "in"},
+    {"say": "During the Gulf War, a US Army medic had his Game Boy with him.", "image": "GameBoy-FL.jpg", "headline": "Gulf War, 1991", "zoom": "in"},
+    {"say": "The barracks were bombed. The case was burnt black. The buttons melted.", "image": "GameBoy-GulfWar.jpg", "headline": "Burnt black", "crop": [0.1, 0.05, 0.9, 0.95], "zoom": "in"},
+    {"voice": "asker", "say": "So it was dead. Right?", "card": "Dead?", "zoom": "in"},
+    {"say": "No. Put in Tetris, and it still played.", "image": "GameBoy-GulfWar.jpg", "headline": "It still worked", "stamp": "Still alive", "zoom": "out"},
+    {"say": "Nintendo sent him a new one, and put this one on display in its New York store for years.", "image": "GameBoy-FL.jpg", "headline": "On display", "zoom": "in"},
+    {"voice": "asker", "say": "Would your phone survive that?", "card": "Would yours?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "The Game Boy That Survived A Bomb 💣",
+    "description": "During the Gulf War, a US Army medic's Game Boy was caught in a bombing. The case was burnt and the buttons melted, but it still played Tetris. Nintendo replaced it and displayed the damaged one in its New York store.\n\n#Shorts #GameBoy #Nintendo #GamingHistory\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\nVoice and edit made with AI tools.",
+    "tags": ["game boy", "gulf war game boy", "game boy survived bomb", "nintendo history", "gaming history", "retro gaming", "dark gaming history"]
+  }
+}

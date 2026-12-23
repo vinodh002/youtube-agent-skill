@@ -1,0 +1,19 @@
+{
+  "id": "short18-dreamcast-last-console",
+  "format": "short", "style": "dark", "rate": "+10%", "cast": {"narrator": "en-US-ChristopherNeural", "asker": "en-US-MichelleNeural"},
+  "scenes": [
+    {"say": "This was the last console Sega ever made.", "image": "Dreamcast-Set.jpg", "headline": "Sega's last console", "zoom": "in"},
+    {"voice": "asker", "say": "The Dreamcast? But it was ahead of its time.", "card": "Ahead of its time?", "zoom": "in"},
+    {"say": "It was. It was the first console with a built-in modem, so you could play online straight out of the box.", "image": "Dreamcast-Set.jpg", "headline": "Online, built in", "zoom": "in"},
+    {"say": "But then the PlayStation 2 was coming, and sales started falling.", "card": "Then came PS2", "headline": "The problem", "zoom": "in"},
+    {"voice": "asker", "say": "So what happened to Sega?", "card": "What happened?", "zoom": "in"},
+    {"say": "In March 2001, Sega stopped making the Dreamcast, and quit making consoles for good.", "card": "March 2001", "headline": "Game over", "stamp": "Discontinued", "zoom": "in"},
+    {"say": "Sega still makes games today. Just for other companies' consoles.", "image": "Dreamcast-Set.jpg", "headline": "The end of an era", "zoom": "out"},
+    {"voice": "asker", "say": "Did you ever own one?", "card": "Did you?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "The Last Console Sega Ever Made 😢",
+    "description": "The Sega Dreamcast was the first console with a built-in modem. Sales fell as the PS2 arrived, and Sega discontinued it on March 31, 2001, leaving the console hardware business.\n\n#Shorts #Sega #Dreamcast #GamingHistory\n\nPhoto: Evan-Amos, Wikimedia Commons (CC BY-SA 3.0).\n\nVoice and edit made with AI tools.",
+    "tags": ["sega dreamcast", "dreamcast", "sega", "last sega console", "gaming history", "dark gaming history"]
+  }
+}

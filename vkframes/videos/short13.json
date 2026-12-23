@@ -1,0 +1,19 @@
+{
+  "id": "short13-atari-buried-games",
+  "format": "short", "style": "dark", "rate": "+10%", "cast": {"narrator": "en-US-ChristopherNeural", "asker": "en-US-MichelleNeural"},
+  "scenes": [
+    {"say": "In 1983, Atari buried hundreds of thousands of games in the desert.", "image": "Atari-ET-Dig.jpg", "headline": "Buried in the desert", "zoom": "in"},
+    {"voice": "asker", "say": "Why would anyone bury video games?", "card": "Why bury games?", "zoom": "in"},
+    {"say": "Atari had made far too many cartridges. Including E.T., one of the most hated games ever.", "image": "Atari-2600.jpg", "headline": "Too many games", "zoom": "in"},
+    {"say": "So trucks dumped them in a landfill in Alamogordo, New Mexico.", "card": "Alamogordo, New Mexico", "headline": "The landfill", "zoom": "in"},
+    {"voice": "asker", "say": "Come on. That's just a legend.", "card": "Just a legend?", "zoom": "in"},
+    {"say": "For thirty years, people thought so. Then in 2014, a team dug it up.", "image": "Atari-ET-Dig.jpg", "headline": "Dug up in 2014", "zoom": "out"},
+    {"say": "They found about thirteen hundred games. E.T. was really there.", "image": "Atari-ET-Found.jpg", "headline": "It was real", "stamp": "Found", "zoom": "in"},
+    {"voice": "asker", "say": "What else is still down there?", "card": "What else?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "Atari Buried Its Games In The Desert ☠️",
+    "description": "In 1983 Atari dumped huge numbers of unsold cartridges, including E.T., in a landfill in Alamogordo, New Mexico. Atari later put the number at about 700,000. In 2014 a dig recovered about 1,300 of them.\n\n#Shorts #Atari #GamingHistory\n\nPhotos (Wikimedia Commons): dig by Taylor Hatmaker (CC BY 2.0); recovered cartridges by Jason from The Wasteland (CC BY 2.0); Atari 2600 by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+    "tags": ["atari", "atari burial", "et atari", "alamogordo", "video game burial", "gaming history", "dark gaming history"]
+  }
+}

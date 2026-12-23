@@ -179,6 +179,7 @@ function render() {
   const ser = REG.series.find(x => x.id === b.series);
   const si = document.getElementById('setinfo');
   si.innerHTML = '';
+  if (b.note) { const n = el('div', '', '⚠ ' + b.note); n.style.cssText = 'color:#ffb703;margin-bottom:6px;font-weight:600'; si.appendChild(n); }
   if (ser) {
     si.append('Series: ', el('b', '', ser.name), ` · Episode ${b.episode} · ${b.topic} · Voices: `,
               Object.values(ser.cast).map(v => v.replace(/^en-\w+-|Neural$/g, '')).join(' + '));
@@ -286,6 +287,7 @@ REG.series.forEach(x => {
 });
 const used = document.getElementById('used');
 REG.used_facts.forEach(f => used.appendChild(el('li', '', f)));
+(REG.channel_history || []).slice(1).forEach(f => used.appendChild(el('li', '', 'On channel before: ' + f)));
 </script>
 </body>
 </html>

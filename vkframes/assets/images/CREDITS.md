@@ -20,3 +20,7 @@
 | PSX-Original-Controller.jpg | PSX-Original-Controller.jpg | Evan-Amos | Public domain |
 - NintendoPS-Proto-1/2/3.jpg — "Nintendo Playstation Prototype" by Mats Lindh, CC BY 2.0 (Wikimedia Commons / Flickr)
 - PSX-Memory-Card.jpg — Evan-Amos, public domain
+- GameBoy-FL.jpg, GameBoy-GulfWar.jpg, Atari-2600.jpg, Wii-console.jpg, Wiimote-Strap.jpg, Xbox360-Pro.jpg — Evan-Amos, public domain
+- Dreamcast-Set.jpg — Evan-Amos, CC BY-SA 3.0
+- Atari-ET-Dig.jpg — "Atari E.T. Dig, Alamogordo, New Mexico" by Taylor Hatmaker, CC BY 2.0
+- Atari-ET-Found.jpg — "ET!" by Jason from The Wasteland, CC BY 2.0

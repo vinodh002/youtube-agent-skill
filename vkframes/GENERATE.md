@@ -7,10 +7,13 @@ The user says **generate** (optionally naming a series or topic, e.g. "generate 
 - Check every planned fact against `used_facts`. Never reuse a fact already there, even in another series.
 - If a new series is started, add it to `series.json` with a `cast` of voices that no other series uses.
 
-## 2. The set
-- **Day 1:** one main video (about 1:30–2:30), with a thumbnail.
-- **Days 2–7:** six Shorts (20–40 s). Each one covers a single fact from the same topic and ends with "more on the channel".
-- **Schedule:** one per day at 8:00 PM IST, starting the day after the last date already on the page (see `to-upload/*/batch.json` and the scheduled videos in `UPLOAD.md`).
+## 2. The set (updated 23 Dec 2026 after checking the channel's data)
+- **7 Shorts, one per day, at 4:00 PM IST** (`--time "4:00 PM IST"`). The channel's views come from Shorts. Long videos got 0–3 views, so only make one if the user asks.
+- **Use the dark style** (`"style": "dark"` in the video JSON). The channel's best Shorts (1,100–1,240 views) are dark, full-screen and fast. The bright purple card style got 1–27 views.
+- **Pacing:** 7–9 scenes of about 3–5 s each. The hook goes in the first scene, and the asker voice comes in by scene 2.
+- **Never repeat a topic.** Check `channel_history` in `series.json` as well as `used_facts`. The channel already covered many topics before Claude, and redoing them flopped.
+- For a white object on a white background, add `"framed": true` to the scene (the cutout fails on white).
+- **Schedule:** start the day after the last date already on the page.
 
 ## 3. Voices: use both voices in every video
 - Put the series `cast` into each video JSON: `"cast": {"narrator": "...", "asker": "..."}`.

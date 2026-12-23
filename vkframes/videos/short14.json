@@ -1,0 +1,19 @@
+{
+  "id": "short14-ps3-air-force",
+  "format": "short", "style": "dark", "rate": "+10%", "cast": {"narrator": "en-US-ChristopherNeural", "asker": "en-US-MichelleNeural"},
+  "scenes": [
+    {"say": "The US Air Force bought over a thousand PlayStation 3s. Not to play games.", "image": "PS3-Consoles-Set.jpg", "headline": "The Air Force bought PS3s", "zoom": "in"},
+    {"voice": "asker", "say": "Then what were they for?", "card": "What for?", "zoom": "in"},
+    {"say": "In 2010, an Air Force lab in New York linked about seventeen hundred PS3s together.", "card": "1,760 PS3s", "headline": "Linked together", "zoom": "in"},
+    {"say": "They built a supercomputer called the Condor Cluster.", "card": "The Condor Cluster", "headline": "A supercomputer", "zoom": "in"},
+    {"voice": "asker", "say": "Was it actually any good?", "card": "Any good?", "zoom": "in"},
+    {"say": "It cost about two million dollars. Similar supercomputers cost many times more.", "card": "About $2 million", "headline": "Cheap power", "zoom": "in"},
+    {"say": "It was used for research, like sharpening radar images.", "image": "PS3-Consoles-Set.jpg", "headline": "Military research", "stamp": "Classified?", "zoom": "out"},
+    {"voice": "asker", "say": "So my PS3 was basically military grade?", "card": "Military grade?", "zoom": "in"}
+  ],
+  "upload": {
+    "title": "The Air Force Built A Supercomputer From PS3s 🛰️",
+    "description": "In 2010 the US Air Force Research Laboratory in Rome, New York built the Condor Cluster from about 1,760 PlayStation 3s. It cost about $2 million and was used for research such as radar imaging.\n\n#Shorts #PS3 #PlayStation #GamingHistory\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\n\nVoice and edit made with AI tools.",
+    "tags": ["ps3 supercomputer", "condor cluster", "air force ps3", "playstation 3", "gaming history", "dark gaming history"]
+  }
+}

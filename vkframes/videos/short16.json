@@ -1,0 +1,82 @@
+{
+  "id": "short16-wii-remote-tvs",
+  "format": "short",
+  "style": "dark",
+  "rate": "+10%",
+  "cast": {
+    "narrator": "en-US-ChristopherNeural",
+    "asker": "en-US-MichelleNeural"
+  },
+  "scenes": [
+    {
+      "say": "In 2006, Wii remotes started flying into TV screens.",
+      "image": "Wiimote-Strap.jpg",
+      "headline": "Flying Wii remotes",
+      "zoom": "in",
+      "framed": true
+    },
+    {
+      "voice": "asker",
+      "say": "Wait, that really happened?",
+      "card": "Really?",
+      "zoom": "in"
+    },
+    {
+      "say": "Players swung too hard, let go, and the thin wrist strap snapped.",
+      "image": "Wiimote-Strap.jpg",
+      "headline": "The strap snapped",
+      "crop": [
+        0.1,
+        0.0,
+        0.9,
+        1.0
+      ],
+      "zoom": "in",
+      "framed": true
+    },
+    {
+      "say": "There were reports of smashed TVs, broken lamps and dented walls.",
+      "card": "Smashed TVs",
+      "headline": "The damage",
+      "stamp": "Broken",
+      "zoom": "in"
+    },
+    {
+      "voice": "asker",
+      "say": "So what did Nintendo do?",
+      "card": "What did Nintendo do?",
+      "zoom": "in"
+    },
+    {
+      "say": "Weeks after launch, it replaced three point two million straps with thicker ones.",
+      "card": "3.2 million straps",
+      "headline": "Replaced",
+      "zoom": "in"
+    },
+    {
+      "say": "Later, Nintendo also added a rubber jacket to the remote.",
+      "image": "Wii-console.jpg",
+      "headline": "Never again",
+      "zoom": "out",
+      "framed": true
+    },
+    {
+      "voice": "asker",
+      "say": "Did you ever hit something?",
+      "card": "Did you?",
+      "zoom": "in"
+    }
+  ],
+  "upload": {
+    "title": "When Wii Remotes Smashed TVs 📺💥",
+    "description": "In December 2006 Nintendo replaced 3.2 million Wii remote wrist straps after reports of remotes flying out of players' hands into TVs and walls. The new straps had thicker cords.\n\n#Shorts #Wii #Nintendo #GamingHistory\n\nPhotos: Evan-Amos, Wikimedia Commons (public domain).\n\nVoice and edit made with AI tools.",
+    "tags": [
+      "wii remote",
+      "wii strap",
+      "wii tv broken",
+      "nintendo wii",
+      "gaming history",
+      "dark gaming history"
+    ]
+  }
+}

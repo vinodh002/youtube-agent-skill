@@ -25,6 +25,9 @@ def main():
     series_id = topic = None
     if "--series" in args:
         k = args.index("--series"); series_id = args[k + 1]; del args[k:k + 2]
+    time = "8:00 PM IST"
+    if "--time" in args:
+        k = args.index("--time"); time = args[k + 1]; del args[k:k + 2]
     if "--topic" in args:
         k = args.index("--topic"); topic = args[k + 1]; del args[k:k + 2]
     name, first, specs = args[0], args[1], args[2:]
@@ -51,7 +54,7 @@ def main():
         items.append({
             "day": i + 1,
             "date": day.isoformat(),
-            "time": "8:00 PM IST",
+            "time": time,
             "kind": "Video" if j["format"] == "long" else "Short",
             "title": u["title"],
             "description": desc,
