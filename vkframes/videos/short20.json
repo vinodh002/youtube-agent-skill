@@ -1,0 +1,74 @@
+{
+ "id": "short20-64dd-never-left-japan",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "Nintendo built an add-on for the N64 that most of the world never saw.",
+   "image": "64DD-Attached.jpg",
+   "headline": "Never seen",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "An add-on? What did it do?",
+   "card": "What did it do?",
+   "zoom": "in"
+  },
+  {
+   "say": "The 64DD sat under the console and read big magnetic disks.",
+   "image": "64DD-Attached.jpg",
+   "headline": "The 64DD",
+   "zoom": "in"
+  },
+  {
+   "say": "It was shown in 1995. Then it was delayed. Again, and again.",
+   "card": "Delayed for years",
+   "headline": "The wait",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "So when did it finally come out?",
+   "card": "When did it come out?",
+   "zoom": "in"
+  },
+  {
+   "say": "December 1999. Only in Japan, and mostly through a monthly subscription.",
+   "image": "N64-Console-Set.jpg",
+   "headline": "Japan only",
+   "zoom": "in"
+  },
+  {
+   "say": "It sold about fifteen thousand units.",
+   "card": "About 15,000",
+   "headline": "Tiny sales",
+   "stamp": "Flop",
+   "zoom": "in"
+  },
+  {
+   "say": "By 2001 it was gone. It never left Japan.",
+   "card": "Never left Japan",
+   "headline": "Gone by 2001",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "The N64 Add-On That Never Left Japan 💾",
+  "description": "The Nintendo 64DD disk drive was shown in 1995 but delayed for years. It finally launched in Japan in December 1999, mostly through the Randnet subscription service, sold about 15,000 units and was discontinued in 2001. It never released outside Japan.\n\n#Shorts #N64 #Nintendo64 #GamingHistory\n\nPhotos (Wikimedia Commons): 64DD by Evan-Amos (CC BY-SA 3.0); Nintendo 64 by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "64dd",
+   "nintendo 64dd",
+   "n64",
+   "nintendo 64",
+   "nintendo flop",
+   "retro gaming",
+   "gaming history"
+  ]
+ }
+}

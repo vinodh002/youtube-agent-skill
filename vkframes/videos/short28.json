@@ -1,0 +1,74 @@
+{
+ "id": "short28-blowing-cartridges-myth",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "Everyone blew into their game cartridges. It didn't do what you think.",
+   "image": "NES-Cartridge.jpg",
+   "headline": "The big myth",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "But it worked! Every time!",
+   "card": "It worked!",
+   "zoom": "in"
+  },
+  {
+   "say": "Nintendo actually told players not to do it.",
+   "card": "Don't blow",
+   "headline": "Nintendo said",
+   "zoom": "in"
+  },
+  {
+   "say": "The moisture in your breath can corrode the metal pins.",
+   "card": "Breath = moisture",
+   "headline": "The damage",
+   "stamp": "Rust",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Then why did the game start working?",
+   "card": "Then why?",
+   "zoom": "in"
+  },
+  {
+   "say": "Because you took it out, and put it back in. That fixed the connection.",
+   "card": "Re-inserting fixed it",
+   "headline": "The real fix",
+   "zoom": "in"
+  },
+  {
+   "say": "Blowing did almost nothing. And over time, it could make things worse.",
+   "image": "NES-Console-Set.jpg",
+   "headline": "Worse over time",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "So we were all doing it wrong?",
+   "card": "All wrong?",
+   "zoom": "in"
+  }
+ ],
+ "upload": {
+  "title": "Blowing In Cartridges Did Nothing 😮‍💨",
+  "description": "Nintendo advised players not to blow into Game Paks: moisture in breath can corrode and contaminate the pin connectors. The fix usually came from re-seating the cartridge.\n\n#Shorts #NES #Nintendo #GamingMyths #RetroGaming\n\nPhotos (Wikimedia Commons): NES cartridge and NES by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "blowing cartridges",
+   "nes cartridge",
+   "gaming myths",
+   "nintendo",
+   "retro gaming",
+   "nes",
+   "gaming history"
+  ]
+ }
+}

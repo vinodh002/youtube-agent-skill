@@ -1,0 +1,76 @@
+{
+ "id": "short31-wii-fit-weight",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "A Nintendo game once told a ten year old girl she was overweight.",
+   "image": "Wii-Balance-Board.jpg",
+   "headline": "Overweight?",
+   "framed": true,
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "A game said that? Which one?",
+   "card": "Which game?",
+   "zoom": "in"
+  },
+  {
+   "say": "Wii Fit. You stood on the Balance Board, and it worked out your body mass.",
+   "image": "Wii-Balance-Board.jpg",
+   "headline": "Wii Fit",
+   "framed": true,
+   "zoom": "in"
+  },
+  {
+   "say": "Then it gave you a label. Including overweight.",
+   "card": "It labelled you",
+   "headline": "The label",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Did anyone complain?",
+   "card": "Complaints?",
+   "zoom": "in"
+  },
+  {
+   "say": "In 2008, parents in Britain did. Experts warned it could hurt kids' self esteem.",
+   "card": "Parents complained",
+   "headline": "2008",
+   "stamp": "Sorry",
+   "zoom": "in"
+  },
+  {
+   "say": "Nintendo apologised. The manual already said results for young kids may not be accurate.",
+   "card": "Nintendo apologised",
+   "headline": "The answer",
+   "zoom": "in"
+  },
+  {
+   "say": "Even so, Wii Fit became one of the biggest games on the Wii.",
+   "image": "Wii-console.jpg",
+   "headline": "Still a hit",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "The Wii Board That Judged Your Weight ⚖️",
+  "description": "Wii Fit used the Balance Board to estimate BMI and label players. In 2008 UK parents complained after it called a 10-year-old overweight; Nintendo apologised and pointed out the manual says results for young children may be inaccurate.\n\n#Shorts #WiiFit #Wii #Nintendo #GamingHistory\n\nPhotos (Wikimedia Commons): Wii Balance Board by Dddeco (CC BY 2.5); Wii by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "wii fit",
+   "wii balance board",
+   "nintendo wii",
+   "wii fit bmi",
+   "nintendo",
+   "gaming history",
+   "gaming controversy"
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "short33-rumble-pak-batteries",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "The first time a controller shook, it needed its own batteries.",
+   "image": "N64-Rumble-Pak.jpg",
+   "headline": "Its own batteries",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Wait, batteries? Inside the controller?",
+   "card": "Batteries?",
+   "zoom": "in"
+  },
+  {
+   "say": "The N64 Rumble Pak. It plugged into the bottom of the controller.",
+   "image": "N64-Controller-Gray.jpg",
+   "headline": "The Rumble Pak",
+   "zoom": "in"
+  },
+  {
+   "say": "It took two AAA batteries, just to vibrate.",
+   "card": "2 AAA batteries",
+   "headline": "Power",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "When did it come out?",
+   "card": "When?",
+   "zoom": "in"
+  },
+  {
+   "say": "In 1997. It came in the box with Star Fox 64.",
+   "card": "With Star Fox 64",
+   "headline": "1997",
+   "stamp": "1997",
+   "zoom": "in"
+  },
+  {
+   "say": "Guinness lists it as the first rumble controller for a home console.",
+   "card": "First rumble",
+   "headline": "Guinness",
+   "zoom": "in"
+  },
+  {
+   "say": "Today every controller shakes. It started with this little box.",
+   "image": "N64-Rumble-Pak.jpg",
+   "headline": "Where it started",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "The First Rumble Came In A Box Of Batteries 🔋",
+  "description": "The Nintendo 64 Rumble Pak launched in 1997 bundled with Star Fox 64. It plugged into the controller's accessory slot and ran on two AAA batteries. Guinness World Records lists it as the first rumble controller for a video game console.\n\n#Shorts #N64 #Nintendo64 #StarFox64 #GamingHistory\n\nPhotos (Wikimedia Commons): Rumble Pak and N64 controller by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "rumble pak",
+   "n64",
+   "nintendo 64",
+   "star fox 64",
+   "controller vibration",
+   "gaming history",
+   "retro gaming"
+  ]
+ }
+}

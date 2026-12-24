@@ -24,3 +24,7 @@
 - Dreamcast-Set.jpg — Evan-Amos, CC BY-SA 3.0
 - Atari-ET-Dig.jpg — "Atari E.T. Dig, Alamogordo, New Mexico" by Taylor Hatmaker, CC BY 2.0
 - Atari-ET-Found.jpg — "ET!" by Jason from The Wasteland, CC BY 2.0
+- Virtual-Boy-Set.jpg, Virtual-Boy-wController.jpg, N64-Console-Set.jpg, NES-Power-Glove.jpg, NES-Console-Set.jpg, Sega-Saturn-Mk1.jpg (Commons: Sega-Saturn-Console-Set-Mk1.jpg), Nokia-NGage-LL.jpg, Nokia-NGage-QD.jpg, PSP-Go-FL.jpg, Game-Boy-Camera.jpg, NES-Cartridge.jpg, Sega-Genesis-Mod1-Set.jpg, Xbox-360-Kinect.jpg (Commons: Xbox-360-Kinect-Standalone.png), Xbox-One-Kinect.jpg, GameCube-Set.jpg, N64-Rumble-Pak.jpg, N64-Controller-Gray.jpg — Evan-Amos, public domain
+- 64DD-Attached.jpg, NES-ROB.jpg — Evan-Amos, CC BY-SA 3.0
+- Wii-Balance-Board.jpg (Commons: Wii Balance Board.JPG) — Dddeco, CC BY 2.5
+- GameCube-Disc.jpg (Commons: GameCube disc.png) — Sixteen Left, CC BY-SA 3.0

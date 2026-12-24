@@ -1,0 +1,74 @@
+{
+ "id": "short30-kinect-record-to-dead",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "This was the fastest selling gadget in the world. Then it disappeared.",
+   "image": "Xbox-360-Kinect.jpg",
+   "headline": "Fastest selling",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Faster than the iPhone?",
+   "card": "Faster than iPhone?",
+   "zoom": "in"
+  },
+  {
+   "say": "Kinect for Xbox 360 sold about eight million in its first sixty days.",
+   "card": "8 million in 60 days",
+   "headline": "2010",
+   "zoom": "in"
+  },
+  {
+   "say": "Guinness named it the fastest selling consumer electronics device.",
+   "card": "World record",
+   "headline": "Guinness",
+   "stamp": "Record",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "So why don't we see it anymore?",
+   "card": "Where did it go?",
+   "zoom": "in"
+  },
+  {
+   "say": "Microsoft put Kinect in every Xbox One. That made it a hundred dollars more than the PS4.",
+   "image": "Xbox-One-Kinect.jpg",
+   "headline": "$100 more",
+   "zoom": "in"
+  },
+  {
+   "say": "In 2014, Microsoft started selling Xbox One without it.",
+   "card": "Dropped in 2014",
+   "headline": "Unbundled",
+   "zoom": "in"
+  },
+  {
+   "say": "In 2017, they stopped making Kinect. From world record, to gone.",
+   "image": "Xbox-One-Kinect.jpg",
+   "headline": "Gone in 2017",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "The Fastest-Selling Gadget Ever, Then Dead 📉",
+  "description": "Kinect for Xbox 360 sold about 8 million units in its first 60 days (Nov 2010 to Jan 2011), earning a Guinness record as the fastest-selling consumer electronics device. Xbox One launched with Kinect at $499 vs PS4 at $399; Microsoft unbundled it in 2014 and stopped making Kinect in 2017.\n\n#Shorts #Kinect #Xbox #GamingHistory\n\nPhotos (Wikimedia Commons): Kinect for Xbox 360 and Xbox One by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "kinect",
+   "xbox kinect",
+   "xbox one",
+   "guinness world record",
+   "microsoft",
+   "gaming history",
+   "gaming fails"
+  ]
+ }
+}

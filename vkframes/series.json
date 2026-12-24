@@ -28,16 +28,45 @@
             "short18"
           ],
           "batch": "2026-12-24-dark-gaming-files"
+        },
+        {
+          "n": 2,
+          "topic": "Console flops, lost add-ons and myths",
+          "dates": "31 Dec 2026 – 14 Jan 2027",
+          "how": "You upload (page)",
+          "videos": [
+            "short19",
+            "short20",
+            "short21",
+            "short22",
+            "long4",
+            "short23",
+            "short24",
+            "short25",
+            "short26",
+            "short27",
+            "short28",
+            "short29",
+            "long5",
+            "short30",
+            "short31",
+            "short32",
+            "short33"
+          ],
+          "batch": "2026-12-31-dark-gaming-files-2"
         }
       ],
       "next_topics": [
-        "Nintendo 64DD: the add-on that flopped",
-        "Virtual Boy: Nintendo's red headache console",
-        "Sony's PSP Go: the console with no discs",
-        "Nintendo's Power Glove disaster",
-        "Sega Saturn's surprise early launch",
-        "N-Gage: Nokia's phone console",
-        "Pokemon episode that sent kids to hospital (Japan 1997)"
+        "Sega 32X and Sega CD: add-ons that split Sega",
+        "Atari Jaguar's '64-bit' claim",
+        "Nintendo's Satellaview: games by satellite",
+        "Xbox One's always-online plan (2013 reversal)",
+        "PS4 vs Xbox One: the $399 announcement",
+        "Sega Dreamcast VMU: a memory card with a screen",
+        "Apple Pippin: Apple's game console",
+        "Philips CD-i and the Zelda games Nintendo hated",
+        "Tiger game.com: the touchscreen handheld",
+        "Wii U: the console nobody understood"
       ]
     },
     {
@@ -116,13 +145,7 @@
       "made_by": "Claude",
       "episodes": [],
       "next_topics": [
-        "PlayStation EyeToy",
-        "Game Boy Camera",
-        "Wii Balance Board",
-        "Nintendo Power Glove",
-        "R.O.B. the robot",
-        "Xbox Kinect",
-        "N64 Rumble Pak"
+        "PlayStation EyeToy"
       ]
     },
     {
@@ -137,7 +160,6 @@
       "made_by": "Claude",
       "episodes": [],
       "next_topics": [
-        "Blowing into cartridges fixed them",
         "Flipping a PS1 upside down made it work",
         "Xbox 360 Red Ring of Death",
         "Wii remotes broke TVs"
@@ -155,7 +177,6 @@
       "made_by": "Claude",
       "episodes": [],
       "next_topics": [
-        "Sega vs Nintendo in the 90s",
         "PS2 vs Dreamcast",
         "Xbox 360 vs PS3",
         "Why Sega stopped making consoles"
@@ -218,7 +239,22 @@
     "Xbox 360 Red Ring of Death $1B+",
     "Wii remote strap replacement 2006",
     "PS3 Other OS removed, settlement",
-    "Dreamcast: first built-in modem, Sega quit hardware 2001"
+    "Dreamcast: first built-in modem, Sega quit hardware 2001",
+    "Virtual Boy: red-only display, Japan sales stopped Dec 1995, ~770,000 sold",
+    "N64 64DD: Japan only Dec 1999, ~15,000 sold, gone 2001",
+    "Power Glove: only 2 games made for it (Bad Street Brawler, Super Glove Ball)",
+    "Sega Saturn surprise US launch E3 May 1995 $399; Sony $299",
+    "N-Gage: sidetalking, battery removal to swap games, QD fixed",
+    "Pokemon Porygon episode Dec 1997: 600+ hospital, never aired again",
+    "PSP Go: no UMD, $249 2009, ended 2011",
+    "Game Boy Camera: Guinness smallest digital camera, 0.014 MP, printer stickers",
+    "R.O.B.: NES sold as toy after 1983 crash, only Gyromite & Stack-Up",
+    "Myth: blowing into cartridges (Nintendo warned, moisture corrodes pins)",
+    "Sega 'Genesis does what Nintendon't' ad campaign, Blast Processing",
+    "Kinect: 8M in 60 days Guinness record; Xbox One bundle; ended 2017",
+    "Wii Fit BMI said 10-year-old overweight 2008, Nintendo apologised",
+    "GameCube 8cm 1.5GB discs: piracy, RE4 two discs, Wii full size",
+    "N64 Rumble Pak 1997 Star Fox 64, 2 AAA, Guinness first rumble"
   ],
   "channel_history": [
     "Already on the channel before Claude (do NOT redo these):",

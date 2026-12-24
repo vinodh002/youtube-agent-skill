@@ -31,3 +31,8 @@ The user says **generate** (optionally naming a series or topic, e.g. "generate 
 6. Add the new facts to `used_facts` in `series.json`.
 7. Package the set and rebuild the page: `python -X utf8 make_batch.py <YYYY-MM-DD-topic> <first-date> --series <id> --topic "<topic>" longN shortA ...`. This records the episode and removes the topic from `next_topics`.
 8. Tell the user to open `vkframes/VK-FRAMES.html` and pick the new set at the top.
+
+## 5. Compilations and pinned dates (added 24 Dec 2026)
+- A weekly long video can be a compilation of the last 7 Shorts: write `videos/longN.json` with `"format": "long"`, `"compilation": ["short12", ...]` and `{chapters}` in the description, then run `python make_compilation.py ../videos/longN.json` and `make_thumb.py` for its thumbnail.
+- In `make_batch.py`, a spec like `long4@2027-01-03@7:00 PM IST` pins that video to a date and time without using up a day slot.
+- Uploading through YouTube Studio in the browser: the page can `fetch()` the mp4 from the GitHub Pages URL and put it into the file input, so full-size files work (the browser tool's own upload is capped at 10 MB). Push first.

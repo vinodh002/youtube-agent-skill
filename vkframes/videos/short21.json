@@ -1,0 +1,74 @@
+{
+ "id": "short21-power-glove",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "In 1989, this glove promised you could control games with your hand.",
+   "image": "NES-Power-Glove.jpg",
+   "headline": "Control with your hand",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Like real motion controls? In 1989?",
+   "card": "In 1989?",
+   "zoom": "in"
+  },
+  {
+   "say": "It was the Power Glove, made by Mattel for the NES.",
+   "image": "NES-Power-Glove.jpg",
+   "headline": "The Power Glove",
+   "zoom": "in"
+  },
+  {
+   "say": "It used sound sensors on the TV to track your hand. And it was very hard to control.",
+   "card": "Hard to control",
+   "headline": "The problem",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "But there must have been lots of games for it?",
+   "card": "Lots of games?",
+   "zoom": "in"
+  },
+  {
+   "say": "Only two games were made for it. Bad Street Brawler, and Super Glove Ball.",
+   "card": "Only 2 games",
+   "headline": "Just two",
+   "stamp": "Two",
+   "zoom": "in"
+  },
+  {
+   "say": "A movie made it look amazing. But most kids gave up on it fast.",
+   "image": "NES-Console-Set.jpg",
+   "headline": "Looked amazing",
+   "zoom": "out"
+  },
+  {
+   "voice": "asker",
+   "say": "So the glove was just a costume?",
+   "card": "Just a costume?",
+   "zoom": "in"
+  }
+ ],
+ "upload": {
+  "title": "The Power Glove Was A Lie 🧤",
+  "description": "Mattel's Power Glove for the NES (1989) promised hand control, but it was hard to use and only two games were made specifically for it: Bad Street Brawler and Super Glove Ball.\n\n#Shorts #PowerGlove #NES #GamingHistory\n\nPhotos (Wikimedia Commons): Power Glove and NES by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "power glove",
+   "nes power glove",
+   "nintendo",
+   "nes",
+   "retro gaming",
+   "gaming history",
+   "gaming fails"
+  ]
+ }
+}

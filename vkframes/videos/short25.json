@@ -1,0 +1,74 @@
+{
+ "id": "short25-psp-go-no-discs",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "In 2009, Sony made a PSP with no place to put a game disc.",
+   "image": "PSP-Go-FL.jpg",
+   "headline": "No discs",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Then how did you play games?",
+   "card": "How did you play?",
+   "zoom": "in"
+  },
+  {
+   "say": "The PSP Go was download only. Every game came from the online store.",
+   "image": "PSP-Go-FL.jpg",
+   "headline": "Download only",
+   "zoom": "in"
+  },
+  {
+   "say": "It cost two hundred forty nine dollars. More than the normal PSP.",
+   "card": "$249",
+   "headline": "The price",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "What about the games people already owned?",
+   "card": "Old games?",
+   "zoom": "in"
+  },
+  {
+   "say": "Your old discs would not work. You had to buy them again, as downloads.",
+   "card": "Buy them again",
+   "headline": "Old discs",
+   "stamp": "Nope",
+   "zoom": "in"
+  },
+  {
+   "say": "Sales were weak. The price kept dropping.",
+   "card": "Price drops",
+   "headline": "Weak sales",
+   "zoom": "in"
+  },
+  {
+   "say": "In 2011, Sony announced it was ending the PSP Go. Just two years in.",
+   "image": "PSP-Go-FL.jpg",
+   "headline": "Two years",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "Sony's Console With No Disc Slot 🚫",
+  "description": "The PSP Go (October 2009, $249) had no UMD drive, so games came only as downloads. In April 2011 Sony announced it was ending the PSP Go.\n\n#Shorts #PSPGo #PSP #PlayStation #GamingHistory\n\nPhotos (Wikimedia Commons): PSP Go by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "psp go",
+   "psp",
+   "sony psp go",
+   "playstation portable",
+   "digital only",
+   "gaming history",
+   "retro gaming"
+  ]
+ }
+}

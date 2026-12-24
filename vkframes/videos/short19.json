@@ -1,0 +1,77 @@
+{
+ "id": "short19-virtual-boy-red-console",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "In 1995, Nintendo made a console that could only show one colour. Red.",
+   "image": "Virtual-Boy-wController.jpg",
+   "headline": "Only red",
+   "zoom": "in",
+   "framed": true
+  },
+  {
+   "voice": "asker",
+   "say": "Wait, only red? Why?",
+   "card": "Why only red?",
+   "zoom": "in"
+  },
+  {
+   "say": "It was called the Virtual Boy. You pressed your face into it to see 3D.",
+   "image": "Virtual-Boy-wController.jpg",
+   "headline": "The Virtual Boy",
+   "zoom": "in",
+   "framed": true
+  },
+  {
+   "say": "Red screens were cheap, and they used less battery power.",
+   "card": "Cheaper. Less power.",
+   "headline": "The reason",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Did people actually like it?",
+   "card": "Did people like it?",
+   "zoom": "in"
+  },
+  {
+   "say": "Not really. Games even reminded players to take a break.",
+   "card": "Take a break",
+   "headline": "Not really",
+   "zoom": "in"
+  },
+  {
+   "say": "In Japan, Nintendo stopped selling it in December 1995. Just five months after launch.",
+   "image": "Virtual-Boy-wController.jpg",
+   "headline": "Five months",
+   "stamp": "Dead",
+   "zoom": "out",
+   "framed": true
+  },
+  {
+   "say": "Worldwide, it sold about seven hundred and seventy thousand. Nintendo's biggest flop.",
+   "card": "About 770,000 sold",
+   "headline": "Biggest flop",
+   "zoom": "in"
+  }
+ ],
+ "upload": {
+  "title": "Nintendo's Red Headache Console 🔴",
+  "description": "The Virtual Boy (1995) could only show red. Nintendo stopped selling it in Japan in December 1995, about five months after launch, and it sold around 770,000 units worldwide.\n\n#Shorts #VirtualBoy #Nintendo #GamingHistory\n\nPhotos (Wikimedia Commons): Virtual Boy by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "virtual boy",
+   "nintendo virtual boy",
+   "nintendo flop",
+   "retro gaming",
+   "gaming history",
+   "dark gaming history",
+   "nintendo"
+  ]
+ }
+}

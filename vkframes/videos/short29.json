@@ -1,0 +1,74 @@
+{
+ "id": "short29-genesis-does-what-nintendont",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "Sega started a war with Nintendo using just one line.",
+   "image": "Sega-Genesis-Mod1-Set.jpg",
+   "headline": "One line",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "One line? What did it say?",
+   "card": "What did it say?",
+   "zoom": "in"
+  },
+  {
+   "say": "Genesis does what Nintendon't.",
+   "card": "Genesis does what Nintendon't",
+   "headline": "The slogan",
+   "zoom": "in"
+  },
+  {
+   "say": "Nintendo ruled with the 8-bit NES. Sega's Genesis was 16-bit.",
+   "image": "NES-Console-Set.jpg",
+   "headline": "8-bit vs 16-bit",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Could they really attack Nintendo by name?",
+   "card": "By name?",
+   "zoom": "in"
+  },
+  {
+   "say": "They did. Sega's American ads took shots at Nintendo again and again.",
+   "card": "Ads attacked Nintendo",
+   "headline": "Attack ads",
+   "stamp": "War",
+   "zoom": "in"
+  },
+  {
+   "say": "Then came Blast Processing. A cool sounding term made for the adverts.",
+   "card": "Blast Processing",
+   "headline": "Next ad",
+   "zoom": "in"
+  },
+  {
+   "say": "This is how the console wars began.",
+   "image": "Sega-Genesis-Mod1-Set.jpg",
+   "headline": "The console wars",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "\"Genesis Does What Nintendon't\" 🔥",
+  "description": "Sega of America's \"Genesis does what Nintendon't\" campaign pitched the 16-bit Genesis directly against Nintendo, followed later by the \"Blast Processing\" ads. It helped start the 90s console war.\n\n#Shorts #Sega #SegaGenesis #ConsoleWars #GamingHistory\n\nPhotos (Wikimedia Commons): Sega Genesis and NES by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "sega genesis",
+   "genesis does what nintendont",
+   "console wars",
+   "sega vs nintendo",
+   "blast processing",
+   "retro gaming",
+   "gaming history"
+  ]
+ }
+}

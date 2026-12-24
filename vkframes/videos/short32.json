@@ -1,0 +1,75 @@
+{
+ "id": "short32-gamecube-tiny-discs",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "Why were GameCube discs so small?",
+   "image": "GameCube-Set.jpg",
+   "headline": "Tiny discs",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Yeah! They looked like toy discs.",
+   "card": "Like toys?",
+   "zoom": "in"
+  },
+  {
+   "say": "They were eight centimetres wide, and held about one point five gigabytes.",
+   "image": "GameCube-Disc.jpg",
+   "headline": "8 cm, 1.5 GB",
+   "framed": true,
+   "zoom": "in"
+  },
+  {
+   "say": "A normal DVD holds four point seven.",
+   "card": "DVD: 4.7 GB",
+   "headline": "Compare",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "So why make them smaller?",
+   "card": "Why smaller?",
+   "zoom": "in"
+  },
+  {
+   "say": "To fight piracy. Only a few licensed factories could make them.",
+   "card": "Stop piracy",
+   "headline": "The reason",
+   "stamp": "Locked",
+   "zoom": "in"
+  },
+  {
+   "say": "Small discs also loaded fast. But big games needed two discs. Like Resident Evil 4.",
+   "card": "Two discs",
+   "headline": "The cost",
+   "zoom": "in"
+  },
+  {
+   "say": "On the Wii, Nintendo switched to full size discs.",
+   "image": "Wii-console.jpg",
+   "headline": "Wii: full size",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "Why GameCube Discs Were Tiny 💿",
+  "description": "GameCube games came on 8 cm discs holding about 1.5 GB (a DVD holds 4.7 GB). Nintendo chose the format mainly to make piracy harder; it also helped load times, but big games like Resident Evil 4 needed two discs. The Wii moved to full-size discs.\n\n#Shorts #GameCube #Nintendo #GamingHistory\n\nPhotos (Wikimedia Commons): GameCube and Wii by Evan-Amos (public domain); GameCube disc by Sixteen Left (CC BY-SA 3.0).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "gamecube",
+   "gamecube discs",
+   "nintendo gamecube",
+   "mini dvd",
+   "nintendo",
+   "gaming history",
+   "retro gaming"
+  ]
+ }
+}

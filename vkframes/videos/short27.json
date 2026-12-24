@@ -1,0 +1,74 @@
+{
+ "id": "short27-rob-the-robot",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "Nintendo once used a robot to sneak its console into stores.",
+   "image": "NES-ROB.jpg",
+   "headline": "A robot",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Sneak it in? Why would they need to?",
+   "card": "Why sneak?",
+   "zoom": "in"
+  },
+  {
+   "say": "After the 1983 video game crash, American stores didn't want video games.",
+   "card": "Stores said no",
+   "headline": "1983 crash",
+   "zoom": "in"
+  },
+  {
+   "say": "So Nintendo sold the NES with a robot. To make it look like a toy.",
+   "image": "NES-ROB.jpg",
+   "headline": "Make it a toy",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Did the robot actually do anything?",
+   "card": "Did it work?",
+   "zoom": "in"
+  },
+  {
+   "say": "He was called R.O.B. Only two games ever used him.",
+   "card": "Only 2 games",
+   "headline": "R.O.B.",
+   "stamp": "Two",
+   "zoom": "in"
+  },
+  {
+   "say": "Gyromite, and Stack-Up. Then he was forgotten.",
+   "card": "Gyromite. Stack-Up.",
+   "headline": "That's it",
+   "zoom": "in"
+  },
+  {
+   "say": "But the trick worked. The NES got into stores.",
+   "image": "NES-Console-Set.jpg",
+   "headline": "It worked",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "Nintendo Sold A Robot To Sneak Into Stores 🤖",
+  "description": "After the 1983 crash, US retailers were wary of video games, so Nintendo marketed the NES as a toy with R.O.B. the Robotic Operating Buddy. Only two games supported R.O.B.: Gyromite and Stack-Up.\n\n#Shorts #NES #ROB #Nintendo #GamingHistory\n\nPhotos (Wikimedia Commons): R.O.B. by Evan-Amos (CC BY-SA 3.0); NES by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "rob the robot",
+   "nes",
+   "nintendo",
+   "video game crash 1983",
+   "retro gaming",
+   "gaming history",
+   "nintendo robot"
+  ]
+ }
+}

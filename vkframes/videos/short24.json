@@ -1,0 +1,74 @@
+{
+ "id": "short24-pokemon-1997-episode",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "In 1997, one Pokemon episode sent hundreds of kids to hospital.",
+   "card": "Hundreds to hospital",
+   "headline": "One episode",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "A cartoon? How is that possible?",
+   "card": "How?",
+   "zoom": "in"
+  },
+  {
+   "say": "On December 16th, 1997, in Japan, an episode showed fast flashing red and blue lights.",
+   "card": "Flashing lights",
+   "headline": "Dec 16, 1997",
+   "zoom": "in"
+  },
+  {
+   "say": "Many viewers had seizures. Over six hundred children went to hospital.",
+   "card": "600+ in hospital",
+   "headline": "That night",
+   "stamp": "Real",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Did they ever show it again?",
+   "card": "Shown again?",
+   "zoom": "in"
+  },
+  {
+   "say": "Never. The episode has not aired again anywhere.",
+   "card": "Never aired again",
+   "headline": "Pulled",
+   "zoom": "in"
+  },
+  {
+   "say": "The show stopped for about four months. TV rules on flashing lights changed.",
+   "card": "4 month break",
+   "headline": "What changed",
+   "zoom": "in"
+  },
+  {
+   "say": "And Porygon, the Pokemon in that episode, almost never appeared in the show again.",
+   "card": "Porygon vanished",
+   "headline": "Porygon",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "The Pokémon Episode Banned After 1997 ⚠️",
+  "description": "On 16 December 1997 a Pokémon episode in Japan (\"Dennō Senshi Porygon\") with flashing red and blue lights caused seizures; over 600 children were taken to hospital. It has never aired again, the show paused for about four months, and Porygon has barely appeared in the anime since. (This video has no flashing images.)\n\n#Shorts #Pokemon #Porygon #GamingHistory\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "pokemon banned episode",
+   "porygon",
+   "pokemon 1997",
+   "electric soldier porygon",
+   "pokemon",
+   "anime history",
+   "dark gaming history"
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "short23-n-gage-sidetalking",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "Nokia made a phone that was also a game console. It went very wrong.",
+   "image": "Nokia-NGage-LL.jpg",
+   "headline": "Phone + console",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "A gaming phone in 2003? Sounds cool.",
+   "card": "Sounds cool?",
+   "zoom": "in"
+  },
+  {
+   "say": "The N-Gage. To make a call, you held it sideways against your ear.",
+   "image": "Nokia-NGage-LL.jpg",
+   "headline": "Sideways calls",
+   "zoom": "in"
+  },
+  {
+   "say": "People called it side-talking. It looked like you were talking into a taco.",
+   "card": "Side-talking",
+   "headline": "The joke",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Okay, but changing games was easy, right?",
+   "card": "Changing games?",
+   "zoom": "in"
+  },
+  {
+   "say": "No. You had to take off the back cover, and pull out the battery.",
+   "card": "Remove the battery",
+   "headline": "To change games",
+   "stamp": "Really",
+   "zoom": "in"
+  },
+  {
+   "say": "A year later, the N-Gage QD fixed both problems.",
+   "image": "Nokia-NGage-QD.jpg",
+   "headline": "The fix",
+   "zoom": "in"
+  },
+  {
+   "say": "But by then, gamers had already moved on.",
+   "card": "Too late",
+   "headline": "Too late",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "Nokia's Phone That Wanted To Be A Game Boy 📱",
+  "description": "Nokia's N-Gage (2003) had to be held sideways to make calls (\"side-talking\"), and changing games meant removing the back cover and battery. The 2004 N-Gage QD fixed both.\n\n#Shorts #NGage #Nokia #GamingHistory\n\nPhotos (Wikimedia Commons): N-Gage and N-Gage QD by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "n-gage",
+   "nokia n-gage",
+   "sidetalking",
+   "nokia",
+   "gaming phone",
+   "gaming history",
+   "retro gaming"
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "short22-saturn-surprise-launch",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "In 1995, Sega launched a console as a surprise. And it backfired.",
+   "image": "Sega-Saturn-Mk1.jpg",
+   "headline": "A surprise launch",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "How can a surprise launch go wrong?",
+   "card": "How did it go wrong?",
+   "zoom": "in"
+  },
+  {
+   "say": "The Sega Saturn was meant to launch in America in September.",
+   "card": "Planned: September",
+   "headline": "The plan",
+   "zoom": "in"
+  },
+  {
+   "say": "Then on stage in May, Sega said: it's in stores. Today. Three hundred ninety nine dollars.",
+   "image": "Sega-Saturn-Mk1.jpg",
+   "headline": "Out today: $399",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "Wait, today? Did the stores know?",
+   "card": "Did stores know?",
+   "zoom": "in"
+  },
+  {
+   "say": "Most didn't. Stores left out got angry, and some stopped selling Sega.",
+   "card": "Stores got angry",
+   "headline": "Left out",
+   "zoom": "in"
+  },
+  {
+   "say": "Then Sony walked on stage and said one number. Two ninety nine.",
+   "card": "$299",
+   "headline": "Sony's answer",
+   "stamp": "$299",
+   "zoom": "in"
+  },
+  {
+   "say": "The PlayStation was a hundred dollars cheaper. The Saturn never caught up.",
+   "image": "Sega-Saturn-Mk1.jpg",
+   "headline": "Never caught up",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "Sega Launched A Console As A Surprise 😳",
+  "description": "At E3 in May 1995 Sega announced the Saturn was on sale in the US that day for $399, months before its planned September launch. Many retailers were left out. At the same show Sony announced the PlayStation at $299.\n\n#Shorts #SegaSaturn #Sega #PlayStation #GamingHistory\n\nPhotos (Wikimedia Commons): Sega Saturn by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "sega saturn",
+   "saturn launch",
+   "sega",
+   "e3 1995",
+   "playstation 299",
+   "console wars",
+   "gaming history"
+  ]
+ }
+}

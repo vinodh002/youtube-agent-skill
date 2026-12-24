@@ -1,0 +1,74 @@
+{
+ "id": "short26-game-boy-camera-record",
+ "format": "short",
+ "style": "dark",
+ "rate": "+10%",
+ "cast": {
+  "narrator": "en-US-ChristopherNeural",
+  "asker": "en-US-MichelleNeural"
+ },
+ "scenes": [
+  {
+   "say": "In 1998, this Game Boy add-on set a world record.",
+   "image": "Game-Boy-Camera.jpg",
+   "headline": "A world record",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "A Game Boy add-on? For what?",
+   "card": "For what?",
+   "zoom": "in"
+  },
+  {
+   "say": "The Game Boy Camera. It took black and white photos on a Game Boy.",
+   "image": "Game-Boy-Camera.jpg",
+   "headline": "The Game Boy Camera",
+   "zoom": "in"
+  },
+  {
+   "say": "Its pictures were tiny. About point zero one megapixels.",
+   "card": "0.014 megapixels",
+   "headline": "Tiny photos",
+   "zoom": "in"
+  },
+  {
+   "voice": "asker",
+   "say": "And that set a record?",
+   "card": "That's a record?",
+   "zoom": "in"
+  },
+  {
+   "say": "Guinness listed it as the world's smallest digital camera.",
+   "card": "Smallest digital camera",
+   "headline": "Guinness",
+   "stamp": "Record",
+   "zoom": "in"
+  },
+  {
+   "say": "You could even print your photos as stickers, with the Game Boy Printer.",
+   "card": "Print stickers",
+   "headline": "Printer",
+   "zoom": "in"
+  },
+  {
+   "say": "For many kids, it was their very first digital camera.",
+   "image": "GameBoy-FL.jpg",
+   "headline": "First camera",
+   "zoom": "out"
+  }
+ ],
+ "upload": {
+  "title": "The Game Boy Was A World-Record Camera 📸",
+  "description": "The Game Boy Camera (1998) took 128x112 black-and-white photos (about 0.014 megapixels). The Guinness Book of Records listed it as the world's smallest digital camera, and photos could be printed as stickers with the Game Boy Printer.\n\n#Shorts #GameBoy #GameBoyCamera #Nintendo #GamingHistory\n\nPhotos (Wikimedia Commons): Game Boy Camera and Game Boy by Evan-Amos (public domain).\n\nVoice and edit made with AI tools.",
+  "tags": [
+   "game boy camera",
+   "game boy",
+   "nintendo",
+   "guinness world record",
+   "retro gaming",
+   "gaming history",
+   "game boy printer"
+  ]
+ }
+}

@@ -35,11 +35,21 @@ def main():
     out = ROOT / "to-upload" / name
     out.mkdir(parents=True, exist_ok=True)
     items = []
-    for i, spec in enumerate(specs):
+    n_day = 0
+    plain_specs = []
+    for i, raw in enumerate(specs):
+        # "long4@2027-01-03@7:00 PM IST" pins a date (and time) and does not use up a day slot
+        spec, *pin = raw.split("@")
+        plain_specs.append(spec)
         j = json.loads((ROOT / "videos" / f"{spec}.json").read_text(encoding="utf-8"))
         vid = j["id"]
         u = j["upload"]
-        day = day0 + dt.timedelta(days=i)
+        if pin:
+            day = dt.date.fromisoformat(pin[0])
+        else:
+            day = day0 + dt.timedelta(days=n_day)
+            n_day += 1
+        item_time = pin[1] if len(pin) > 1 else time
         prefix = f"{i + 1}_{day.strftime('%d%b')}"
         src = ROOT / "output" / vid
         video_file = f"{prefix}_{vid}.mp4"
@@ -54,7 +64,7 @@ def main():
         items.append({
             "day": i + 1,
             "date": day.isoformat(),
-            "time": time,
+            "time": item_time,
             "kind": "Video" if j["format"] == "long" else "Short",
             "title": u["title"],
             "description": desc,
@@ -63,6 +73,7 @@ def main():
             "video": video_file,
             "thumbnail": thumb,
         })
+    items.sort(key=lambda x: (x["date"], x["time"]))
     batch = {"name": name, "created": dt.date.today().isoformat(), "items": items,
              "series": series_id, "topic": topic}
     if series_id:
@@ -70,11 +81,11 @@ def main():
         reg = json.loads(reg_path.read_text(encoding="utf-8"))
         ser = next(x for x in reg["series"] if x["id"] == series_id)
         if not any(e.get("batch") == name for e in ser["episodes"]):
-            last = dt.date.fromisoformat(items[-1]["date"])
+            last = max(dt.date.fromisoformat(x["date"]) for x in items)
             ser["episodes"].append({
                 "n": len(ser["episodes"]) + 1, "topic": topic or name,
                 "dates": f"{day0.strftime('%d %b %Y')} – {last.strftime('%d %b %Y')}",
-                "how": "You upload (page)", "videos": specs, "batch": name})
+                "how": "You upload (page)", "videos": plain_specs, "batch": name})
             ser["status"] = "running"
             if topic in ser.get("next_topics", []):
                 ser["next_topics"].remove(topic)
